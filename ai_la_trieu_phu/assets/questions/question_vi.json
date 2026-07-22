@@ -1,0 +1,1577 @@
+[
+  {
+    "id": 1,
+    "difficulty": "easy",
+    "question": "Thủ đô của Việt Nam là gì?",
+    "options": ["Hà Nội", "TP. Hồ Chí Minh", "Đà Nẵng", "Hải Phòng"],
+    "correct_index": 0
+  },
+  {
+    "id": 2,
+    "difficulty": "easy",
+    "question": "Con vật nào được coi là 'Chúa sơn lâm'?",
+    "options": ["Sư tử", "Hổ", "Báo", "Gấu"],
+    "correct_index": 1
+  },
+  {
+    "id": 3,
+    "difficulty": "easy",
+    "question": "Mặt Trời mọc ở hướng nào?",
+    "options": ["Tây", "Bắc", "Đông", "Nam"],
+    "correct_index": 2
+  },
+  {
+    "id": 4,
+    "difficulty": "easy",
+    "question": "Nước hóa thành đá khi ở nhiệt độ nào dưới áp suất khí quyển chuẩn?",
+    "options": ["100 độ C", "50 độ C", "10 độ C", "0 độ C"],
+    "correct_index": 3
+  },
+  {
+    "id": 5,
+    "difficulty": "easy",
+    "question": "Đại dương nào lớn nhất thế giới?",
+    "options": ["Thái Bình Dương", "Đại Tây Dương", "Ấn Độ Dương", "Bắc Băng Dương"],
+    "correct_index": 0
+  },
+  {
+    "id": 6,
+    "difficulty": "easy",
+    "question": "Trong Tiếng Việt, bảng chữ cái bắt đầu bằng chữ nào?",
+    "options": ["B", "A", "C", "D"],
+    "correct_index": 1
+  },
+  {
+    "id": 7,
+    "difficulty": "easy",
+    "question": "Một năm thông thường có bao nhiêu ngày?",
+    "options": ["360 ngày", "364 ngày", "365 ngày", "366 ngày"],
+    "correct_index": 2
+  },
+  {
+    "id": 8,
+    "difficulty": "easy",
+    "question": "Loại quả nào thường xuất hiện trong truyền thuyết 'Sự tích dưa hấu'?",
+    "options": ["Quả dừa", "Quả táo", "Quả xoài", "Quả dưa hấu"],
+    "correct_index": 3
+  },
+  {
+    "id": 9,
+    "difficulty": "easy",
+    "question": "Màu nào là sự kết hợp giữa màu đỏ và màu vàng?",
+    "options": ["Màu cam", "Màu tím", "Màu xanh lá", "Màu nâu"],
+    "correct_index": 0
+  },
+  {
+    "id": 10,
+    "difficulty": "easy",
+    "question": "Bộ phận nào của cây đảm nhận chức năng quang hợp chính?",
+    "options": ["Rễ", "Lá", "Thân", "Hoa"],
+    "correct_index": 1
+  },
+  {
+    "id": 11,
+    "difficulty": "easy",
+    "question": "Tam giác có bao nhiêu cạnh?",
+    "options": ["2", "4", "3", "5"],
+    "correct_index": 2
+  },
+  {
+    "id": 12,
+    "difficulty": "easy",
+    "question": "Con người hít thở khí nào để duy trì sự sống?",
+    "options": ["Cacbonic", "Nơ-tron", "Metan", "Oxy"],
+    "correct_index": 3
+  },
+  {
+    "id": 13,
+    "difficulty": "easy",
+    "question": "Quốc kỳ Việt Nam có bao nhiêu ngôi sao?",
+    "options": ["1", "2", "3", "5"],
+    "correct_index": 0
+  },
+  {
+    "id": 14,
+    "difficulty": "easy",
+    "question": "Loài động vật nào sau đây biết bay?",
+    "options": ["Rùa", "Chim bồ câu", "Mèo", "Chó"],
+    "correct_index": 1
+  },
+  {
+    "id": 15,
+    "difficulty": "easy",
+    "question": "1 giờ có bao nhiêu phút?",
+    "options": ["30 phút", "100 phút", "60 phút", "45 phút"],
+    "correct_index": 2
+  },
+  {
+    "id": 16,
+    "difficulty": "easy",
+    "question": "Sữa bò có màu gì?",
+    "options": ["Xanh", "Vàng", "Đỏ", "Trắng"],
+    "correct_index": 3
+  },
+  {
+    "id": 17,
+    "difficulty": "easy",
+    "question": "Trái Đất quay xung quanh cái gì?",
+    "options": ["Mặt Trời", "Mặt Trăng", "Sao Hỏa", "Sao Kim"],
+    "correct_index": 0
+  },
+  {
+    "id": 18,
+    "difficulty": "easy",
+    "question": "Đâu là nhạc cụ dây?",
+    "options": ["Trống", "Đàn Guitar", "Kèn Trumpet", "Sáo"],
+    "correct_index": 1
+  },
+  {
+    "id": 19,
+    "difficulty": "easy",
+    "question": "Thành phố nào nổi tiếng với Tháp Eiffel?",
+    "options": ["London", "New York", "Paris", "Tokyo"],
+    "correct_index": 2
+  },
+  {
+    "id": 20,
+    "difficulty": "easy",
+    "question": "Trong bóng đá, mỗi đội trên sân có bao nhiêu cầu thủ thi đấu chính thức?",
+    "options": ["9 cầu thủ", "10 cầu thủ", "12 cầu thủ", "11 cầu thủ"],
+    "correct_index": 3
+  },
+  {
+    "id": 21,
+    "difficulty": "easy",
+    "question": "Con ong hút chất gì từ hoa để tạo mật?",
+    "options": ["Nhiệm hoa", "Lá hoa", "Rễ hoa", "Thân hoa"],
+    "correct_index": 0
+  },
+  {
+    "id": 22,
+    "difficulty": "easy",
+    "question": "Nước biển có vị gì?",
+    "options": ["Ngọt", "Mặn", "Chua", "Đắng"],
+    "correct_index": 1
+  },
+  {
+    "id": 23,
+    "difficulty": "easy",
+    "question": "Lớp học thường dùng vật gì để viết lên bảng đen?",
+    "options": ["Bút chì", "Bút mực", "Phấn", "Bút màu"],
+    "correct_index": 2
+  },
+  {
+    "id": 24,
+    "difficulty": "easy",
+    "question": "Sông Mê Kông chảy qua quốc gia nào cuối cùng trước khi ra biển?",
+    "options": ["Lào", "Campuchia", "Thái Lan", "Việt Nam"],
+    "correct_index": 3
+  },
+  {
+    "id": 25,
+    "difficulty": "easy",
+    "question": "Bảy sắc cầu vồng bắt đầu bằng màu nào theo thứ tự truyền thống?",
+    "options": ["Đỏ", "Cam", "Vàng", "Lục"],
+    "correct_index": 0
+  },
+  {
+    "id": 26,
+    "difficulty": "easy",
+    "question": "Ngủ là hoạt động sinh lý giúp cơ thể làm gì?",
+    "options": ["Tăng thể lực liên tục", "Nghỉ ngơi và phục hồi", "Ăn uống", "Vận động mạnh"],
+    "correct_index": 1
+  },
+  {
+    "id": 27,
+    "difficulty": "easy",
+    "question": "CâyTre thuộc họ nhà gì?",
+    "options": ["Họ Thân gỗ", "Họ Sen", "Họ Hòa thảo (Cỏ)", "Họ Cúc"],
+    "correct_index": 2
+  },
+  {
+    "id": 28,
+    "difficulty": "easy",
+    "question": "Đâu là loài động vật sống dưới nước?",
+    "options": ["Gà", "Thỏ", "Hổ", "Cá cừu"],
+    "correct_index": 3
+  },
+  {
+    "id": 29,
+    "difficulty": "easy",
+    "question": "Chữ cái nào đại diện cho nguyên tố Hóa học Hydro?",
+    "options": ["H", "O", "N", "C"],
+    "correct_index": 0
+  },
+  {
+    "id": 30,
+    "difficulty": "easy",
+    "question": "Ai là tác giả của truyện cổ tích 'Tấm Cám'?",
+    "options": ["Nguyễn Du", "Dân gian", "Tô Hoài", "Nam Cao"],
+    "correct_index": 1
+  },
+  {
+    "id": 31,
+    "difficulty": "easy",
+    "question": "Châu lục nào lạnh nhất trên Trái Đất?",
+    "options": ["Châu Á", "Châu Phi", "Châu Nam Cực", "Châu Âu"],
+    "correct_index": 2
+  },
+  {
+    "id": 32,
+    "difficulty": "easy",
+    "question": "Trong bảng cửu chương, 5 x 5 bằng bao nhiêu?",
+    "options": ["20", "30", "15", "25"],
+    "correct_index": 3
+  },
+  {
+    "id": 33,
+    "difficulty": "easy",
+    "question": "Hành tinh nào còn được gọi là 'Hành tinh Đỏ'?",
+    "options": ["Sao Hỏa", "Sao Kim", "Sao Thủy", "Sao Mộc"],
+    "correct_index": 0
+  },
+  {
+    "id": 34,
+    "difficulty": "easy",
+    "question": "Đèn giao thông dừng lại có màu gì?",
+    "options": ["Xanh", "Đỏ", "Vàng", "Cam"],
+    "correct_index": 1
+  },
+  {
+    "id": 35,
+    "difficulty": "easy",
+    "question": "Internet là mạng kết nối toàn cầu của cái gì?",
+    "options": ["Điện thoại cố định", "Tivi", "Máy tính", "Đài radio"],
+    "correct_index": 2
+  },
+  {
+    "id": 36,
+    "difficulty": "easy",
+    "question": "Mùa nào trong năm thường có tuyết rơi ở các nước ôn đới?",
+    "options": ["Mùa xuân", "Mùa hạ", "Mùa thu", "Mùa đông"],
+    "correct_index": 3
+  },
+  {
+    "id": 37,
+    "difficulty": "easy",
+    "question": "Đâu là loài động vật có vú biết đẻ trứng?",
+    "options": ["Thú mỏ vịt", "Cá voi", "Kangaroo", "Dơi"],
+    "correct_index": 0
+  },
+  {
+    "id": 38,
+    "difficulty": "easy",
+    "question": "Cái gì dùng để đo nhiệt độ cơ thể?",
+    "options": ["Cân", "Nhiệt kế", "Thước dây", "Đồng hồ"],
+    "correct_index": 1
+  },
+  {
+    "id": 39,
+    "difficulty": "easy",
+    "question": "Người Việt Nam dùng dụng cụ gắp thức ăn truyền thống nào?",
+    "options": ["Nĩa", "Thìa", "Đũa", "Dao"],
+    "correct_index": 2
+  },
+  {
+    "id": 40,
+    "difficulty": "easy",
+    "question": "Loài vật nào nổi tiếng với sự chăm chỉ gặp trong ca dao, tục ngữ?",
+    "options": ["Mèo", "Chó", "Lợn", "Con kiến"],
+    "correct_index": 3
+  },
+  {
+    "id": 41,
+    "difficulty": "easy",
+    "question": "Tờ tiền Việt Nam đồng hiện nay làm bằng chất liệu gì chủ yếu?",
+    "options": ["Polymer", "Giấy coton", "Vải", "Kim loại"],
+    "correct_index": 0
+  },
+  {
+    "id": 42,
+    "difficulty": "easy",
+    "question": "Một tuần có bao nhiêu ngày?",
+    "options": ["5 ngày", "7 ngày", "6 ngày", "8 ngày"],
+    "correct_index": 1
+  },
+  {
+    "id": 43,
+    "difficulty": "easy",
+    "question": "Món ăn 'Phở' là đặc sản nổi tiếng của quốc gia nào?",
+    "options": ["Nhật Bản", "Hàn Quốc", "Việt Nam", "Trung Quốc"],
+    "correct_index": 2
+  },
+  {
+    "id": 44,
+    "difficulty": "easy",
+    "question": "Cơ quan nào trong cơ thể bơm máu đi khắp cơ thể?",
+    "options": ["Phổi", "Gan", "Dạ dày", "Tim"],
+    "correct_index": 3
+  },
+  {
+    "id": 45,
+    "difficulty": "easy",
+    "question": "Châu lục nào có diện tích lớn nhất thế giới?",
+    "options": ["Châu Á", "Châu Phi", "Châu Mỹ", "Châu Âu"],
+    "correct_index": 0
+  },
+  {
+    "id": 46,
+    "difficulty": "easy",
+    "question": "Đâu là loài động vật chạy nhanh nhất trên đất liền?",
+    "options": ["Sư tử", "Báo gấm (Cheetah)", "Ngựa", "Linh dương"],
+    "correct_index": 1
+  },
+  {
+    "id": 47,
+    "difficulty": "easy",
+    "question": "Người ta thường dùng gốm sứ để làm gì?",
+    "options": ["Mặc", "Xe đạp", "Bát đĩa, bình hoa", "Giày dép"],
+    "correct_index": 2
+  },
+  {
+    "id": 48,
+    "difficulty": "easy",
+    "question": "Loài cá nào lớn nhất đại dương hiện nay?",
+    "options": ["Cá mập trắng", "Cá heo", "Cá ngừ", "Cá voi xanh"],
+    "correct_index": 3
+  },
+  {
+    "id": 49,
+    "difficulty": "easy",
+    "question": "Đâu là đồ dùng dùng để che mưa?",
+    "options": ["Ô (Dù)", "Kính râm", "Khăn quàng", "Mũ bảo hiểm"],
+    "correct_index": 0
+  },
+  {
+    "id": 50,
+    "difficulty": "easy",
+    "question": "Trái Đất có bao nhiêu vệ tinh tự nhiên?",
+    "options": ["2", "1", "3", "0"],
+    "correct_index": 1
+  },
+  {
+    "id": 51,
+    "difficulty": "medium",
+    "question": "Thành phố nào là thủ đô của Úc (Australia)?",
+    "options": ["Canberra", "Sydney", "Melbourne", "Brisbane"],
+    "correct_index": 0
+  },
+  {
+    "id": 52,
+    "difficulty": "medium",
+    "question": "Chất nào chiếm tỷ lệ phần trăm thể tích lớn nhất trong không khí Trái Đất?",
+    "options": ["Oxy", "Nito", "Cacbonic", "Argon"],
+    "correct_index": 1
+  },
+  {
+    "id": 53,
+    "difficulty": "medium",
+    "question": "Ai là tác giả của tác phẩm văn học 'Tắt đèn'?",
+    "options": ["Nam Cao", "Vũ Trọng Phụng", "Ngô Tất Tố", "Thạch Lam"],
+    "correct_index": 2
+  },
+  {
+    "id": 54,
+    "difficulty": "medium",
+    "question": "Bộ phận nào trên cơ thể người đảm nhận chức năng lọc máu chính?",
+    "options": ["Gan", "Phổi", "Dạ dày", "Thận"],
+    "correct_index": 3
+  },
+  {
+    "id": 55,
+    "difficulty": "medium",
+    "question": "Nước nào có diện tích lãnh thổ lớn nhất thế giới?",
+    "options": ["Nga", "Trung Quốc", "Mỹ", "Canada"],
+    "correct_index": 0
+  },
+  {
+    "id": 56,
+    "difficulty": "medium",
+    "question": "Trong hóa học, bảng tuần hoàn các nguyên tố do ai sáng lập ra?",
+    "options": ["Albert Einstein", "Dmitri Mendeleev", "Isaac Newton", "Marie Curie"],
+    "correct_index": 1
+  },
+  {
+    "id": 57,
+    "difficulty": "medium",
+    "question": "Hồ nước ngọt tự nhiên lớn nhất Việt Nam là hồ nào?",
+    "options": ["Hồ Tây", "Hồ Dầu Tiếng", "Hồ Ba Bể", "Hồ Trị An"],
+    "correct_index": 2
+  },
+  {
+    "id": 58,
+    "difficulty": "medium",
+    "question": "Giải vô địch bóng đá thế giới (FIFA World Cup) đầu tiên được tổ chức tại quốc gia nào?",
+    "options": ["Thụy Sĩ", "Ý", "Brazil", "Uruguay"],
+    "correct_index": 3
+  },
+  {
+    "id": 59,
+    "difficulty": "medium",
+    "question": "Kênh đào Suez nối liền hai vùng biển nào?",
+    "options": ["Địa Trung Hải và Biển Đỏ", "Đại Tây Dương và Thái Bình Dương", "Biển Đen và Địa Trung Hải", "Biển Bắc và Biển Baltic"],
+    "correct_index": 0
+  },
+  {
+    "id": 60,
+    "difficulty": "medium",
+    "question": "Sương mù là hiện tượng ngưng tụ của chất nào trong không khí?",
+    "options": ["Khí Ozon", "Hơi nước", "Khí Cacbonic", "Bụi mịn"],
+    "correct_index": 1
+  },
+  {
+    "id": 61,
+    "difficulty": "medium",
+    "question": "Khai mạc Đại hội Thể thao Đông Nam Á (SEA Games) lần thứ nhất diễn ra vào năm nào?",
+    "options": ["1951", "1965", "1959", "1977"],
+    "correct_index": 2
+  },
+  {
+    "id": 62,
+    "difficulty": "medium",
+    "question": "Động vật có vú duy nhất có khả năng bay chủ động là loài nào?",
+    "options": ["Sóc bay", "Thằn lằn bay", "Cáo bay", "Dơi"],
+    "correct_index": 3
+  },
+  {
+    "id": 63,
+    "difficulty": "medium",
+    "question": "Thành phố nào nổi tiếng với công trình Đấu trường Colosseum?",
+    "options": ["Rôma (Rome)", "Athens", "Madrid", "Milano"],
+    "correct_index": 0
+  },
+  {
+    "id": 64,
+    "difficulty": "medium",
+    "question": "Nguyên tố nào có số hiệu nguyên tử Z = 1 trong Bảng tuần hoàn?",
+    "options": ["Heli", "Hydro", "Cacbon", "Oxy"],
+    "correct_index": 1
+  },
+  {
+    "id": 65,
+    "difficulty": "medium",
+    "question": "Dãy núi nào dài nhất thế giới nằm trên mặt đất?",
+    "options": ["Himalaya", "Rocky", "Andes", "Alps"],
+    "correct_index": 2
+  },
+  {
+    "id": 66,
+    "difficulty": "medium",
+    "question": "Trận chiến trên sông Bạch Đằng năm 938 gắn liền với vị tướng danh tiếng nào?",
+    "options": ["Lý Thường Kiệt", "Trần Hưng Đạo", "Lê Lợi", "Ngô Quyền"],
+    "correct_index": 3
+  },
+  {
+    "id": 67,
+    "difficulty": "medium",
+    "question": "Tác phẩm điện ảnh nào đoạt nhiều giải Oscar nhất trong lịch sử (11 giải cùng hai phim khác)?",
+    "options": ["Titanic", "Avatar", "La La Land", "Forrest Gump"],
+    "correct_index": 0
+  },
+  {
+    "id": 68,
+    "difficulty": "medium",
+    "question": "Hệ điều hành Windows do tập đoàn công nghệ nào phát triển?",
+    "options": ["Apple", "Microsoft", "Google", "IBM"],
+    "correct_index": 1
+  },
+  {
+    "id": 69,
+    "difficulty": "medium",
+    "question": "Đảo lớn nhất thế giới tính theo diện tích bề mặt là gì?",
+    "options": ["Madagascar", "Borneo", "Greenland", "Sumatra"],
+    "correct_index": 2
+  },
+  {
+    "id": 70,
+    "difficulty": "medium",
+    "question": "Máu người có màu đỏ chủ yếu do sự xuất hiện của chất nào?",
+    "options": ["Bạch cầu", "Tiểu cầu", "Huyết tương", "Hemoglobin (Huyết hồng tố)"],
+    "correct_index": 3
+  },
+  {
+    "id": 71,
+    "difficulty": "medium",
+    "question": "Trong âm nhạc, nốt nhạc nào đứng ngay sau nốt Sol trên thang âm cơ bản?",
+    "options": ["La", "Si", "Fa", "Do"],
+    "correct_index": 0
+  },
+  {
+    "id": 72,
+    "difficulty": "medium",
+    "question": "Trận Điện Biên Phủ diễn ra vào năm nào?",
+    "options": ["1945", "1954", "1968", "1975"],
+    "correct_index": 1
+  },
+  {
+    "id": 73,
+    "difficulty": "medium",
+    "question": "Quốc gia nào có dân số đông thứ hai thế giới hiện nay (sau Ấn Độ)?",
+    "options": ["Mỹ", "Indonesia", "Trung Quốc", "Pakistan"],
+    "correct_index": 2
+  },
+  {
+    "id": 74,
+    "difficulty": "medium",
+    "question": "Hành tinh nào có vòng đai (sao đai) rõ ràng và lớn nhất trong Hệ Mặt Trời?",
+    "options": ["Sao Mộc", "Sao Thiên Vương", "Sao Hải Vương", "Sao Thổ"],
+    "correct_index": 3
+  },
+  {
+    "id": 75,
+    "difficulty": "medium",
+    "question": "Nhà bác học nào phát minh ra bóng đèn dây tóc thương mại thành công?",
+    "options": ["Thomas Edison", "Nikola Tesla", "Alexander Graham Bell", "Benjamin Franklin"],
+    "correct_index": 0
+  },
+  {
+    "id": 76,
+    "difficulty": "medium",
+    "question": "Đơn vị đo cường độ dòng điện trong Hệ đo lường quốc tế (SI) là gì?",
+    "options": ["Volt", "Ampere", "Ohm", "Watt"],
+    "correct_index": 1
+  },
+  {
+    "id": 77,
+    "difficulty": "medium",
+    "question": "Tác phẩm văn học 'Chí Phèo' ban đầu có tên gọi gốc là gì?",
+    "options": ["Đôi lứa xứng đôi", "Con người bốt rác", "Cái lò gạch cũ", "Làng Vũ Đại ngày ấy"],
+    "correct_index": 2
+  },
+  {
+    "id": 78,
+    "difficulty": "medium",
+    "question": "Sông dài nhất thế giới tính theo hầu hết các tài liệu địa lý hiện đại là sông nào?",
+    "options": ["Sông Amazon", "Sông Mê Kông", "Sông Trường Giang", "Sông Niên (Nile)"],
+    "correct_index": 3
+  },
+  {
+    "id": 79,
+    "difficulty": "medium",
+    "question": "Hệ điều hành Android ban đầu được phát triển bởi công ty cùng tên trước khi được mua lại bởi tập đoàn nào?",
+    "options": ["Google", "Microsoft", "Samsung", "Nokia"],
+    "correct_index": 0
+  },
+  {
+    "id": 80,
+    "difficulty": "medium",
+    "question": "Thành phố nào được xem là thủ đô tài chính của Ấn Độ?",
+    "options": ["New Delhi", "Mumbai", "Bangalore", "Kolkata"],
+    "correct_index": 1
+  },
+  {
+    "id": 81,
+    "difficulty": "medium",
+    "question": "Lễ hội Ok Om Bok của người Khmer thường diễn ra ở khu vực nào tại Việt Nam?",
+    "options": ["Tây Nguyên", "Đông Bắc Bộ", "Đồng bằng sông Cửu Long", "Tây Bắc Bộ"],
+    "correct_index": 2
+  },
+  {
+    "id": 82,
+    "difficulty": "medium",
+    "question": "Vận tốc ánh sáng trong chân không gần bằng bao nhiêu km/s?",
+    "options": ["150.000 km/s", "200.000 km/s", "250.000 km/s", "300.000 km/s"],
+    "correct_index": 3
+  },
+  {
+    "id": 83,
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây không thuộc khu vực Đông Nam Á (ASEAN)?",
+    "options": ["Bangladesh", "Timor-Leste", "Brunei", "Laos"],
+    "correct_index": 0
+  },
+  {
+    "id": 84,
+    "difficulty": "medium",
+    "question": "Đơn vị đo tần số Hertz (Hz) được đặt theo tên của nhà vật lý người nước nào?",
+    "options": ["Anh", "Đức", "Pháp", "Mỹ"],
+    "correct_index": 1
+  },
+  {
+    "id": 85,
+    "difficulty": "medium",
+    "question": "Loài hoa nào là quốc hoa chính thức của Nhật Bản?",
+    "options": ["Hoa Mẫu Đơn", "Hoa Sen", "Hoa Anh Đào (Sakura)", "Hoa Cúc"],
+    "correct_index": 2
+  },
+  {
+    "id": 86,
+    "difficulty": "medium",
+    "question": "Trong môn cờ tướng, quân cờ nào chỉ được di chuyển trong phạm vi 'Cung'?",
+    "options": ["Mã", "Tượng", "Xe", "Tướng"],
+    "correct_index": 3
+  },
+  {
+    "id": 87,
+    "difficulty": "medium",
+    "question": "Bức họa nổi tiếng 'Mona Lisa' hiện đang được lưu giữ tại bảo tàng nào?",
+    "options": ["Bảo tàng Louvre", "Bảo tàng British", "Bảo tàng Metropolitan", "Bảo tàng Hermitage"],
+    "correct_index": 0
+  },
+  {
+    "id": 88,
+    "difficulty": "medium",
+    "question": "Ngôn ngữ lập trình nào được sử dụng phổ biến hàng đầu cho phát triển ứng dụng Web phía máy chủ và Trí tuệ nhân tạo (AI)?",
+    "options": ["HTML", "Python", "CSS", "SQL"],
+    "correct_index": 1
+  },
+  {
+    "id": 89,
+    "difficulty": "medium",
+    "question": "Công trình Vạn Lý Trường Thành nằm ở quốc gia nào?",
+    "options": ["Ấn Độ", "Nhật Bản", "Trung Quốc", "Hàn Quốc"],
+    "correct_index": 2
+  },
+  {
+    "id": 90,
+    "difficulty": "medium",
+    "question": "Hiện tượng cầu vồng hình thành do sự khúc xạ và phản xạ của ánh sáng qua vật thể nào?",
+    "options": ["Không khí khô", "Bụi khí quyển", "Mây đen", "Hạt nước mưa"],
+    "correct_index": 3
+  },
+  {
+    "id": 91,
+    "difficulty": "medium",
+    "question": "Chất khí nào thoát ra chính khi mở một chai nước nước ngọt có ga?",
+    "options": ["Cacbon dioxide (CO2)", "Oxy (O2)", "Nito (N2)", "Mêtan (CH4)"],
+    "correct_index": 0
+  },
+  {
+    "id": 92,
+    "difficulty": "medium",
+    "question": "Ai là người đầu tiên đặt chân lên Mặt Trăng vào năm 1969?",
+    "options": ["Yuri Gagarin", "Neil Armstrong", "Buzz Aldrin", "Michael Collins"],
+    "correct_index": 1
+  },
+  {
+    "id": 93,
+    "difficulty": "medium",
+    "question": "Sông Hồng bắt nguồn từ quốc gia nào trước khi chảy vào Việt Nam?",
+    "options": ["Lào", "Campuchia", "Trung Quốc", "Thái Lan"],
+    "correct_index": 2
+  },
+  {
+    "id": 94,
+    "difficulty": "medium",
+    "question": "Vitamin nào tổng hợp chủ yếu khi da tiếp xúc trực tiếp với ánh nắng mặt trời?",
+    "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+    "correct_index": 3
+  },
+  {
+    "id": 95,
+    "difficulty": "medium",
+    "question": "Tháp nghiêng Pisa nằm ở quốc gia nào?",
+    "options": ["Ý", "Pháp", "Tây Ban Nha", "Hy Lạp"],
+    "correct_index": 0
+  },
+  {
+    "id": 51,
+    "difficulty": "medium",
+    "question": "Thành phố nào là thủ đô của Úc (Australia)?",
+    "options": ["Canberra", "Sydney", "Melbourne", "Brisbane"],
+    "correct_index": 0
+  },
+  {
+    "id": 52,
+    "difficulty": "medium",
+    "question": "Chất nào chiếm tỷ lệ phần trăm thể tích lớn nhất trong không khí Trái Đất?",
+    "options": ["Oxy", "Nito", "Cacbonic", "Argon"],
+    "correct_index": 1
+  },
+  {
+    "id": 53,
+    "difficulty": "medium",
+    "question": "Ai là tác giả của tác phẩm văn học 'Tắt đèn'?",
+    "options": ["Nam Cao", "Vũ Trọng Phụng", "Ngô Tất Tố", "Thạch Lam"],
+    "correct_index": 2
+  },
+  {
+    "id": 54,
+    "difficulty": "medium",
+    "question": "Bộ phận nào trên cơ thể người đảm nhận chức năng lọc máu chính?",
+    "options": ["Gan", "Phổi", "Dạ dày", "Thận"],
+    "correct_index": 3
+  },
+  {
+    "id": 55,
+    "difficulty": "medium",
+    "question": "Nước nào có diện tích lãnh thổ lớn nhất thế giới?",
+    "options": ["Nga", "Trung Quốc", "Mỹ", "Canada"],
+    "correct_index": 0
+  },
+  {
+    "id": 56,
+    "difficulty": "medium",
+    "question": "Trong hóa học, bảng tuần hoàn các nguyên tố do ai sáng lập ra?",
+    "options": ["Albert Einstein", "Dmitri Mendeleev", "Isaac Newton", "Marie Curie"],
+    "correct_index": 1
+  },
+  {
+    "id": 57,
+    "difficulty": "medium",
+    "question": "Hồ nước ngọt tự nhiên lớn nhất Việt Nam là hồ nào?",
+    "options": ["Hồ Tây", "Hồ Dầu Tiếng", "Hồ Ba Bể", "Hồ Trị An"],
+    "correct_index": 2
+  },
+  {
+    "id": 58,
+    "difficulty": "medium",
+    "question": "Giải vô địch bóng đá thế giới (FIFA World Cup) đầu tiên được tổ chức tại quốc gia nào?",
+    "options": ["Thụy Sĩ", "Ý", "Brazil", "Uruguay"],
+    "correct_index": 3
+  },
+  {
+    "id": 59,
+    "difficulty": "medium",
+    "question": "Kênh đào Suez nối liền hai vùng biển nào?",
+    "options": ["Địa Trung Hải và Biển Đỏ", "Đại Tây Dương và Thái Bình Dương", "Biển Đen và Địa Trung Hải", "Biển Bắc và Biển Baltic"],
+    "correct_index": 0
+  },
+  {
+    "id": 60,
+    "difficulty": "medium",
+    "question": "Sương mù là hiện tượng ngưng tụ của chất nào trong không khí?",
+    "options": ["Khí Ozon", "Hơi nước", "Khí Cacbonic", "Bụi mịn"],
+    "correct_index": 1
+  },
+  {
+    "id": 61,
+    "difficulty": "medium",
+    "question": "Khai mạc Đại hội Thể thao Đông Nam Á (SEA Games) lần thứ nhất diễn ra vào năm nào?",
+    "options": ["1951", "1965", "1959", "1977"],
+    "correct_index": 2
+  },
+  {
+    "id": 62,
+    "difficulty": "medium",
+    "question": "Động vật có vú duy nhất có khả năng bay chủ động là loài nào?",
+    "options": ["Sóc bay", "Thằn lằn bay", "Cáo bay", "Dơi"],
+    "correct_index": 3
+  },
+  {
+    "id": 63,
+    "difficulty": "medium",
+    "question": "Thành phố nào nổi tiếng với công trình Đấu trường Colosseum?",
+    "options": ["Rôma (Rome)", "Athens", "Madrid", "Milano"],
+    "correct_index": 0
+  },
+  {
+    "id": 64,
+    "difficulty": "medium",
+    "question": "Nguyên tố nào có số hiệu nguyên tử Z = 1 trong Bảng tuần hoàn?",
+    "options": ["Heli", "Hydro", "Cacbon", "Oxy"],
+    "correct_index": 1
+  },
+  {
+    "id": 65,
+    "difficulty": "medium",
+    "question": "Dãy núi nào dài nhất thế giới nằm trên mặt đất?",
+    "options": ["Himalaya", "Rocky", "Andes", "Alps"],
+    "correct_index": 2
+  },
+  {
+    "id": 66,
+    "difficulty": "medium",
+    "question": "Trận chiến trên sông Bạch Đằng năm 938 gắn liền với vị tướng danh tiếng nào?",
+    "options": ["Lý Thường Kiệt", "Trần Hưng Đạo", "Lê Lợi", "Ngô Quyền"],
+    "correct_index": 3
+  },
+  {
+    "id": 67,
+    "difficulty": "medium",
+    "question": "Tác phẩm điện ảnh nào đoạt nhiều giải Oscar nhất trong lịch sử (11 giải cùng hai phim khác)?",
+    "options": ["Titanic", "Avatar", "La La Land", "Forrest Gump"],
+    "correct_index": 0
+  },
+  {
+    "id": 68,
+    "difficulty": "medium",
+    "question": "Hệ điều hành Windows do tập đoàn công nghệ nào phát triển?",
+    "options": ["Apple", "Microsoft", "Google", "IBM"],
+    "correct_index": 1
+  },
+  {
+    "id": 69,
+    "difficulty": "medium",
+    "question": "Đảo lớn nhất thế giới tính theo diện tích bề mặt là gì?",
+    "options": ["Madagascar", "Borneo", "Greenland", "Sumatra"],
+    "correct_index": 2
+  },
+  {
+    "id": 70,
+    "difficulty": "medium",
+    "question": "Máu người có màu đỏ chủ yếu do sự xuất hiện của chất nào?",
+    "options": ["Bạch cầu", "Tiểu cầu", "Huyết tương", "Hemoglobin (Huyết hồng tố)"],
+    "correct_index": 3
+  },
+  {
+    "id": 71,
+    "difficulty": "medium",
+    "question": "Trong âm nhạc, nốt nhạc nào đứng ngay sau nốt Sol trên thang âm cơ bản?",
+    "options": ["La", "Si", "Fa", "Do"],
+    "correct_index": 0
+  },
+  {
+    "id": 72,
+    "difficulty": "medium",
+    "question": "Trận Điện Biên Phủ diễn ra vào năm nào?",
+    "options": ["1945", "1954", "1968", "1975"],
+    "correct_index": 1
+  },
+  {
+    "id": 73,
+    "difficulty": "medium",
+    "question": "Quốc gia nào có dân số đông thứ hai thế giới hiện nay (sau Ấn Độ)?",
+    "options": ["Mỹ", "Indonesia", "Trung Quốc", "Pakistan"],
+    "correct_index": 2
+  },
+  {
+    "id": 74,
+    "difficulty": "medium",
+    "question": "Hành tinh nào có vòng đai (sao đai) rõ ràng và lớn nhất trong Hệ Mặt Trời?",
+    "options": ["Sao Mộc", "Sao Thiên Vương", "Sao Hải Vương", "Sao Thổ"],
+    "correct_index": 3
+  },
+  {
+    "id": 75,
+    "difficulty": "medium",
+    "question": "Nhà bác học nào phát minh ra bóng đèn dây tóc thương mại thành công?",
+    "options": ["Thomas Edison", "Nikola Tesla", "Alexander Graham Bell", "Benjamin Franklin"],
+    "correct_index": 0
+  },
+  {
+    "id": 76,
+    "difficulty": "medium",
+    "question": "Đơn vị đo cường độ dòng điện trong Hệ đo lường quốc tế (SI) là gì?",
+    "options": ["Volt", "Ampere", "Ohm", "Watt"],
+    "correct_index": 1
+  },
+  {
+    "id": 77,
+    "difficulty": "medium",
+    "question": "Tác phẩm văn học 'Chí Phèo' ban đầu có tên gọi gốc là gì?",
+    "options": ["Đôi lứa xứng đôi", "Con người bốt rác", "Cái lò gạch cũ", "Làng Vũ Đại ngày ấy"],
+    "correct_index": 2
+  },
+  {
+    "id": 78,
+    "difficulty": "medium",
+    "question": "Sông dài nhất thế giới tính theo hầu hết các tài liệu địa lý hiện đại là sông nào?",
+    "options": ["Sông Amazon", "Sông Mê Kông", "Sông Trường Giang", "Sông Niên (Nile)"],
+    "correct_index": 3
+  },
+  {
+    "id": 79,
+    "difficulty": "medium",
+    "question": "Hệ điều hành Android ban đầu được phát triển bởi công ty cùng tên trước khi được mua lại bởi tập đoàn nào?",
+    "options": ["Google", "Microsoft", "Samsung", "Nokia"],
+    "correct_index": 0
+  },
+  {
+    "id": 80,
+    "difficulty": "medium",
+    "question": "Thành phố nào được xem là thủ đô tài chính của Ấn Độ?",
+    "options": ["New Delhi", "Mumbai", "Bangalore", "Kolkata"],
+    "correct_index": 1
+  },
+  {
+    "id": 81,
+    "difficulty": "medium",
+    "question": "Lễ hội Ok Om Bok của người Khmer thường diễn ra ở khu vực nào tại Việt Nam?",
+    "options": ["Tây Nguyên", "Đông Bắc Bộ", "Đồng bằng sông Cửu Long", "Tây Bắc Bộ"],
+    "correct_index": 2
+  },
+  {
+    "id": 82,
+    "difficulty": "medium",
+    "question": "Vận tốc ánh sáng trong chân không gần bằng bao nhiêu km/s?",
+    "options": ["150.000 km/s", "200.000 km/s", "250.000 km/s", "300.000 km/s"],
+    "correct_index": 3
+  },
+  {
+    "id": 83,
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây không thuộc khu vực Đông Nam Á (ASEAN)?",
+    "options": ["Bangladesh", "Timor-Leste", "Brunei", "Laos"],
+    "correct_index": 0
+  },
+  {
+    "id": 84,
+    "difficulty": "medium",
+    "question": "Đơn vị đo tần số Hertz (Hz) được đặt theo tên của nhà vật lý người nước nào?",
+    "options": ["Anh", "Đức", "Pháp", "Mỹ"],
+    "correct_index": 1
+  },
+  {
+    "id": 85,
+    "difficulty": "medium",
+    "question": "Loài hoa nào là quốc hoa chính thức của Nhật Bản?",
+    "options": ["Hoa Mẫu Đơn", "Hoa Sen", "Hoa Anh Đào (Sakura)", "Hoa Cúc"],
+    "correct_index": 2
+  },
+  {
+    "id": 86,
+    "difficulty": "medium",
+    "question": "Trong môn cờ tướng, quân cờ nào chỉ được di chuyển trong phạm vi 'Cung'?",
+    "options": ["Mã", "Tượng", "Xe", "Tướng"],
+    "correct_index": 3
+  },
+  {
+    "id": 87,
+    "difficulty": "medium",
+    "question": "Bức họa nổi tiếng 'Mona Lisa' hiện đang được lưu giữ tại bảo tàng nào?",
+    "options": ["Bảo tàng Louvre", "Bảo tàng British", "Bảo tàng Metropolitan", "Bảo tàng Hermitage"],
+    "correct_index": 0
+  },
+  {
+    "id": 88,
+    "difficulty": "medium",
+    "question": "Ngôn ngữ lập trình nào được sử dụng phổ biến hàng đầu cho phát triển ứng dụng Web phía máy chủ và Trí tuệ nhân tạo (AI)?",
+    "options": ["HTML", "Python", "CSS", "SQL"],
+    "correct_index": 1
+  },
+  {
+    "id": 89,
+    "difficulty": "medium",
+    "question": "Công trình Vạn Lý Trường Thành nằm ở quốc gia nào?",
+    "options": ["Ấn Độ", "Nhật Bản", "Trung Quốc", "Hàn Quốc"],
+    "correct_index": 2
+  },
+  {
+    "id": 90,
+    "difficulty": "medium",
+    "question": "Hiện tượng cầu vồng hình thành do sự khúc xạ và phản xạ của ánh sáng qua vật thể nào?",
+    "options": ["Không khí khô", "Bụi khí quyển", "Mây đen", "Hạt nước mưa"],
+    "correct_index": 3
+  },
+  {
+    "id": 91,
+    "difficulty": "medium",
+    "question": "Chất khí nào thoát ra chính khi mở một chai nước nước ngọt có ga?",
+    "options": ["Cacbon dioxide (CO2)", "Oxy (O2)", "Nito (N2)", "Mêtan (CH4)"],
+    "correct_index": 0
+  },
+  {
+    "id": 92,
+    "difficulty": "medium",
+    "question": "Ai là người đầu tiên đặt chân lên Mặt Trăng vào năm 1969?",
+    "options": ["Yuri Gagarin", "Neil Armstrong", "Buzz Aldrin", "Michael Collins"],
+    "correct_index": 1
+  },
+  {
+    "id": 93,
+    "difficulty": "medium",
+    "question": "Sông Hồng bắt nguồn từ quốc gia nào trước khi chảy vào Việt Nam?",
+    "options": ["Lào", "Campuchia", "Trung Quốc", "Thái Lan"],
+    "correct_index": 2
+  },
+  {
+    "id": 94,
+    "difficulty": "medium",
+    "question": "Vitamin nào tổng hợp chủ yếu khi da tiếp xúc trực tiếp với ánh nắng mặt trời?",
+    "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+    "correct_index": 3
+  },
+  {
+    "id": 95,
+    "difficulty": "medium",
+    "question": "Tháp nghiêng Pisa nằm ở quốc gia nào?",
+    "options": ["Ý", "Pháp", "Tây Ban Nha", "Hy Lạp"],
+    "correct_index": 0
+  },
+  {
+    "id": 51,
+    "difficulty": "medium",
+    "question": "Thành phố nào là thủ đô của Úc (Australia)?",
+    "options": ["Canberra", "Sydney", "Melbourne", "Brisbane"],
+    "correct_index": 0
+  },
+  {
+    "id": 52,
+    "difficulty": "medium",
+    "question": "Chất nào chiếm tỷ lệ phần trăm thể tích lớn nhất trong không khí Trái Đất?",
+    "options": ["Oxy", "Nito", "Cacbonic", "Argon"],
+    "correct_index": 1
+  },
+  {
+    "id": 53,
+    "difficulty": "medium",
+    "question": "Ai là tác giả của tác phẩm văn học 'Tắt đèn'?",
+    "options": ["Nam Cao", "Vũ Trọng Phụng", "Ngô Tất Tố", "Thạch Lam"],
+    "correct_index": 2
+  },
+  {
+    "id": 54,
+    "difficulty": "medium",
+    "question": "Bộ phận nào trên cơ thể người đảm nhận chức năng lọc máu chính?",
+    "options": ["Gan", "Phổi", "Dạ dày", "Thận"],
+    "correct_index": 3
+  },
+  {
+    "id": 55,
+    "difficulty": "medium",
+    "question": "Nước nào có diện tích lãnh thổ lớn nhất thế giới?",
+    "options": ["Nga", "Trung Quốc", "Mỹ", "Canada"],
+    "correct_index": 0
+  },
+  {
+    "id": 56,
+    "difficulty": "medium",
+    "question": "Trong hóa học, bảng tuần hoàn các nguyên tố do ai sáng lập ra?",
+    "options": ["Albert Einstein", "Dmitri Mendeleev", "Isaac Newton", "Marie Curie"],
+    "correct_index": 1
+  },
+  {
+    "id": 57,
+    "difficulty": "medium",
+    "question": "Hồ nước ngọt tự nhiên lớn nhất Việt Nam là hồ nào?",
+    "options": ["Hồ Tây", "Hồ Dầu Tiếng", "Hồ Ba Bể", "Hồ Trị An"],
+    "correct_index": 2
+  },
+  {
+    "id": 58,
+    "difficulty": "medium",
+    "question": "Giải vô địch bóng đá thế giới (FIFA World Cup) đầu tiên được tổ chức tại quốc gia nào?",
+    "options": ["Thụy Sĩ", "Ý", "Brazil", "Uruguay"],
+    "correct_index": 3
+  },
+  {
+    "id": 59,
+    "difficulty": "medium",
+    "question": "Kênh đào Suez nối liền hai vùng biển nào?",
+    "options": ["Địa Trung Hải và Biển Đỏ", "Đại Tây Dương và Thái Bình Dương", "Biển Đen và Địa Trung Hải", "Biển Bắc và Biển Baltic"],
+    "correct_index": 0
+  },
+  {
+    "id": 60,
+    "difficulty": "medium",
+    "question": "Sương mù là hiện tượng ngưng tụ của chất nào trong không khí?",
+    "options": ["Khí Ozon", "Hơi nước", "Khí Cacbonic", "Bụi mịn"],
+    "correct_index": 1
+  },
+  {
+    "id": 61,
+    "difficulty": "medium",
+    "question": "Khai mạc Đại hội Thể thao Đông Nam Á (SEA Games) lần thứ nhất diễn ra vào năm nào?",
+    "options": ["1951", "1965", "1959", "1977"],
+    "correct_index": 2
+  },
+  {
+    "id": 62,
+    "difficulty": "medium",
+    "question": "Động vật có vú duy nhất có khả năng bay chủ động là loài nào?",
+    "options": ["Sóc bay", "Thằn lằn bay", "Cáo bay", "Dơi"],
+    "correct_index": 3
+  },
+  {
+    "id": 63,
+    "difficulty": "medium",
+    "question": "Thành phố nào nổi tiếng với công trình Đấu trường Colosseum?",
+    "options": ["Rôma (Rome)", "Athens", "Madrid", "Milano"],
+    "correct_index": 0
+  },
+  {
+    "id": 64,
+    "difficulty": "medium",
+    "question": "Nguyên tố nào có số hiệu nguyên tử Z = 1 trong Bảng tuần hoàn?",
+    "options": ["Heli", "Hydro", "Cacbon", "Oxy"],
+    "correct_index": 1
+  },
+  {
+    "id": 65,
+    "difficulty": "medium",
+    "question": "Dãy núi nào dài nhất thế giới nằm trên mặt đất?",
+    "options": ["Himalaya", "Rocky", "Andes", "Alps"],
+    "correct_index": 2
+  },
+  {
+    "id": 66,
+    "difficulty": "medium",
+    "question": "Trận chiến trên sông Bạch Đằng năm 938 gắn liền với vị tướng danh tiếng nào?",
+    "options": ["Lý Thường Kiệt", "Trần Hưng Đạo", "Lê Lợi", "Ngô Quyền"],
+    "correct_index": 3
+  },
+  {
+    "id": 67,
+    "difficulty": "medium",
+    "question": "Tác phẩm điện ảnh nào đoạt nhiều giải Oscar nhất trong lịch sử (11 giải cùng hai phim khác)?",
+    "options": ["Titanic", "Avatar", "La La Land", "Forrest Gump"],
+    "correct_index": 0
+  },
+  {
+    "id": 68,
+    "difficulty": "medium",
+    "question": "Hệ điều hành Windows do tập đoàn công nghệ nào phát triển?",
+    "options": ["Apple", "Microsoft", "Google", "IBM"],
+    "correct_index": 1
+  },
+  {
+    "id": 69,
+    "difficulty": "medium",
+    "question": "Đảo lớn nhất thế giới tính theo diện tích bề mặt là gì?",
+    "options": ["Madagascar", "Borneo", "Greenland", "Sumatra"],
+    "correct_index": 2
+  },
+  {
+    "id": 70,
+    "difficulty": "medium",
+    "question": "Máu người có màu đỏ chủ yếu do sự xuất hiện của chất nào?",
+    "options": ["Bạch cầu", "Tiểu cầu", "Huyết tương", "Hemoglobin (Huyết hồng tố)"],
+    "correct_index": 3
+  },
+  {
+    "id": 71,
+    "difficulty": "medium",
+    "question": "Trong âm nhạc, nốt nhạc nào đứng ngay sau nốt Sol trên thang âm cơ bản?",
+    "options": ["La", "Si", "Fa", "Do"],
+    "correct_index": 0
+  },
+  {
+    "id": 72,
+    "difficulty": "medium",
+    "question": "Trận Điện Biên Phủ diễn ra vào năm nào?",
+    "options": ["1945", "1954", "1968", "1975"],
+    "correct_index": 1
+  },
+  {
+    "id": 73,
+    "difficulty": "medium",
+    "question": "Quốc gia nào có dân số đông thứ hai thế giới hiện nay (sau Ấn Độ)?",
+    "options": ["Mỹ", "Indonesia", "Trung Quốc", "Pakistan"],
+    "correct_index": 2
+  },
+  {
+    "id": 74,
+    "difficulty": "medium",
+    "question": "Hành tinh nào có vòng đai (sao đai) rõ ràng và lớn nhất trong Hệ Mặt Trời?",
+    "options": ["Sao Mộc", "Sao Thiên Vương", "Sao Hải Vương", "Sao Thổ"],
+    "correct_index": 3
+  },
+  {
+    "id": 75,
+    "difficulty": "medium",
+    "question": "Nhà bác học nào phát minh ra bóng đèn dây tóc thương mại thành công?",
+    "options": ["Thomas Edison", "Nikola Tesla", "Alexander Graham Bell", "Benjamin Franklin"],
+    "correct_index": 0
+  },
+  {
+    "id": 76,
+    "difficulty": "medium",
+    "question": "Đơn vị đo cường độ dòng điện trong Hệ đo lường quốc tế (SI) là gì?",
+    "options": ["Volt", "Ampere", "Ohm", "Watt"],
+    "correct_index": 1
+  },
+  {
+    "id": 77,
+    "difficulty": "medium",
+    "question": "Tác phẩm văn học 'Chí Phèo' ban đầu có tên gọi gốc là gì?",
+    "options": ["Đôi lứa xứng đôi", "Con người bốt rác", "Cái lò gạch cũ", "Làng Vũ Đại ngày ấy"],
+    "correct_index": 2
+  },
+  {
+    "id": 78,
+    "difficulty": "medium",
+    "question": "Sông dài nhất thế giới tính theo hầu hết các tài liệu địa lý hiện đại là sông nào?",
+    "options": ["Sông Amazon", "Sông Mê Kông", "Sông Trường Giang", "Sông Niên (Nile)"],
+    "correct_index": 3
+  },
+  {
+    "id": 79,
+    "difficulty": "medium",
+    "question": "Hệ điều hành Android ban đầu được phát triển bởi công ty cùng tên trước khi được mua lại bởi tập đoàn nào?",
+    "options": ["Google", "Microsoft", "Samsung", "Nokia"],
+    "correct_index": 0
+  },
+  {
+    "id": 80,
+    "difficulty": "medium",
+    "question": "Thành phố nào được xem là thủ đô tài chính của Ấn Độ?",
+    "options": ["New Delhi", "Mumbai", "Bangalore", "Kolkata"],
+    "correct_index": 1
+  },
+  {
+    "id": 81,
+    "difficulty": "medium",
+    "question": "Lễ hội Ok Om Bok của người Khmer thường diễn ra ở khu vực nào tại Việt Nam?",
+    "options": ["Tây Nguyên", "Đông Bắc Bộ", "Đồng bằng sông Cửu Long", "Tây Bắc Bộ"],
+    "correct_index": 2
+  },
+  {
+    "id": 82,
+    "difficulty": "medium",
+    "question": "Vận tốc ánh sáng trong chân không gần bằng bao nhiêu km/s?",
+    "options": ["150.000 km/s", "200.000 km/s", "250.000 km/s", "300.000 km/s"],
+    "correct_index": 3
+  },
+  {
+    "id": 83,
+    "difficulty": "medium",
+    "question": "Quốc gia nào sau đây không thuộc khu vực Đông Nam Á (ASEAN)?",
+    "options": ["Bangladesh", "Timor-Leste", "Brunei", "Laos"],
+    "correct_index": 0
+  },
+  {
+    "id": 84,
+    "difficulty": "medium",
+    "question": "Đơn vị đo tần số Hertz (Hz) được đặt theo tên của nhà vật lý người nước nào?",
+    "options": ["Anh", "Đức", "Pháp", "Mỹ"],
+    "correct_index": 1
+  },
+  {
+    "id": 85,
+    "difficulty": "medium",
+    "question": "Loài hoa nào là quốc hoa chính thức của Nhật Bản?",
+    "options": ["Hoa Mẫu Đơn", "Hoa Sen", "Hoa Anh Đào (Sakura)", "Hoa Cúc"],
+    "correct_index": 2
+  },
+  {
+    "id": 86,
+    "difficulty": "medium",
+    "question": "Trong môn cờ tướng, quân cờ nào chỉ được di chuyển trong phạm vi 'Cung'?",
+    "options": ["Mã", "Tượng", "Xe", "Tướng"],
+    "correct_index": 3
+  },
+  {
+    "id": 87,
+    "difficulty": "medium",
+    "question": "Bức họa nổi tiếng 'Mona Lisa' hiện đang được lưu giữ tại bảo tàng nào?",
+    "options": ["Bảo tàng Louvre", "Bảo tàng British", "Bảo tàng Metropolitan", "Bảo tàng Hermitage"],
+    "correct_index": 0
+  },
+  {
+    "id": 88,
+    "difficulty": "medium",
+    "question": "Ngôn ngữ lập trình nào được sử dụng phổ biến hàng đầu cho phát triển ứng dụng Web phía máy chủ và Trí tuệ nhân tạo (AI)?",
+    "options": ["HTML", "Python", "CSS", "SQL"],
+    "correct_index": 1
+  },
+  {
+    "id": 89,
+    "difficulty": "medium",
+    "question": "Công trình Vạn Lý Trường Thành nằm ở quốc gia nào?",
+    "options": ["Ấn Độ", "Nhật Bản", "Trung Quốc", "Hàn Quốc"],
+    "correct_index": 2
+  },
+  {
+    "id": 90,
+    "difficulty": "medium",
+    "question": "Hiện tượng cầu vồng hình thành do sự khúc xạ và phản xạ của ánh sáng qua vật thể nào?",
+    "options": ["Không khí khô", "Bụi khí quyển", "Mây đen", "Hạt nước mưa"],
+    "correct_index": 3
+  },
+  {
+    "id": 91,
+    "difficulty": "medium",
+    "question": "Chất khí nào thoát ra chính khi mở một chai nước nước ngọt có ga?",
+    "options": ["Cacbon dioxide (CO2)", "Oxy (O2)", "Nito (N2)", "Mêtan (CH4)"],
+    "correct_index": 0
+  },
+  {
+    "id": 92,
+    "difficulty": "medium",
+    "question": "Ai là người đầu tiên đặt chân lên Mặt Trăng vào năm 1969?",
+    "options": ["Yuri Gagarin", "Neil Armstrong", "Buzz Aldrin", "Michael Collins"],
+    "correct_index": 1
+  },
+  {
+    "id": 93,
+    "difficulty": "medium",
+    "question": "Sông Hồng bắt nguồn từ quốc gia nào trước khi chảy vào Việt Nam?",
+    "options": ["Lào", "Campuchia", "Trung Quốc", "Thái Lan"],
+    "correct_index": 2
+  },
+  {
+    "id": 94,
+    "difficulty": "medium",
+    "question": "Vitamin nào tổng hợp chủ yếu khi da tiếp xúc trực tiếp với ánh nắng mặt trời?",
+    "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+    "correct_index": 3
+  },
+  {
+    "id": 95,
+    "difficulty": "medium",
+    "question": "Tháp nghiêng Pisa nằm ở quốc gia nào?",
+    "options": ["Ý", "Pháp", "Tây Ban Nha", "Hy Lạp"],
+    "correct_index": 0
+  },
+  {
+    "id": 96,
+    "difficulty": "hard",
+    "question": "Vị vua nào của triều đại Nhà Trần đã thành lập ra thiền phái Trúc Lâm Yên Tử?",
+    "options": ["Trần Nhân Tông", "Trần Thái Tông", "Trần Thánh Tông", "Trần Anh Tông"],
+    "correct_index": 0
+  },
+  {
+    "id": 97,
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây không có đường biên giới giáp với biển (Landlocked country)?",
+    "options": ["Thái Lan", "Mongolia (Mông Cổ)", "Việt Nam", "Malaysia"],
+    "correct_index": 1
+  },
+  {
+    "id": 98,
+    "difficulty": "hard",
+    "question": "Hợp chất nào chịu trách nhiệm chính tạo nên vị cay đặc trưng của ớt?",
+    "options": ["Piperine", "Curcumin", "Capsaicin", "Allicin"],
+    "correct_index": 2
+  },
+  {
+    "id": 99,
+    "difficulty": "hard",
+    "question": "Hiệp ước Geneva về việc chấm dứt chiến sự ở Đông Dương được ký kết vào năm nào?",
+    "options": ["1946", "1950", "1973", "1954"],
+    "correct_index": 3
+  },
+  {
+    "id": 100,
+    "difficulty": "hard",
+    "question": "Thành phố nào từng được gọi là Constantinople trong lịch sử?",
+    "options": ["Istanbul", "Athens", "Cairo", "Alexandria"],
+    "correct_index": 0
+  },
+  {
+    "id": 101,
+    "difficulty": "hard",
+    "question": "Trong sinh học, bào quan nào được xem là 'nhà máy năng lượng' (Powerhouse) của tế bào nhân thực?",
+    "options": ["Lưới nội chất", "Ti thể (Mitochondria)", "Bộ máy Golgi", "Không bào"],
+    "correct_index": 1
+  },
+  {
+    "id": 102,
+    "difficulty": "hard",
+    "question": "Tác phẩm tiểu thuyết nổi tiếng 'Trăm năm cô đơn' là của nhà văn thuộc quốc gia nào?",
+    "options": ["Tây Ban Nha", "Argentina", "Colombia", "Mexico"],
+    "correct_index": 2
+  },
+  {
+    "id": 103,
+    "difficulty": "hard",
+    "question": "Trong hệ điều hành Linux, lệnh nào dùng để thay đổi quyền truy cập của tệp tin?",
+    "options": ["chown", "chgrp", "sudo", "chmod"],
+    "correct_index": 3
+  },
+  {
+    "id": 104,
+    "difficulty": "hard",
+    "question": "Sông Danube chảy qua hoặc là ranh giới tự nhiên của bao nhiêu quốc gia tại Châu Âu?",
+    "options": ["10", "8", "12", "6"],
+    "correct_index": 0
+  },
+  {
+    "id": 105,
+    "difficulty": "hard",
+    "question": "Nguyên tố kim loại nào có nhiệt độ nóng chảy cao nhất trong Bảng tuần hoàn?",
+    "options": ["Titan (Ti)", "Vonfram (W)", "Bạch kim (Pt)", "Crom (Cr)"],
+    "correct_index": 1
+  },
+  {
+    "id": 106,
+    "difficulty": "hard",
+    "question": "Ai là nữ phi hành gia đầu tiên bay vào không gian?",
+    "options": ["Sally Ride", "Svetlana Savitskaya", "Valentina Tereshkova", "Mae Jemison"],
+    "correct_index": 2
+  },
+  {
+    "id": 107,
+    "difficulty": "hard",
+    "question": "Trận đánh nào được coi là điểm xoay chuyển cục diện Chiến tranh thế giới thứ hai tại mặt trận Châu Âu?",
+    "options": ["Trận Normandy", "Trận Trân Châu Cảng", "Trận Berlin", "Trận Stalingrad"],
+    "correct_index": 3
+  },
+  {
+    "id": 108,
+    "difficulty": "hard",
+    "question": "Họa sĩ Salvador Dalí nổi tiếng với trường phái hội họa nào?",
+    "options": ["Trường phái Siêu thực (Surrealism)", "Trường phái Lập thể (Cubism)", "Trường phái Ấn tượng (Impressionism)", "Trường phái Biểu hiện (Expressionism)"],
+    "correct_index": 0
+  },
+  {
+    "id": 109,
+    "difficulty": "hard",
+    "question": "Vùng biển sâu nhất thế giới là rãnh Mariana, độ sâu cực đại nằm ở khu vực nào?",
+    "options": ["Hố Puerto Rico", "Vực vực Challenger (Challenger Deep)", "Hố Sunda", "Rãnh Java"],
+    "correct_index": 1
+  },
+  {
+    "id": 110,
+    "difficulty": "hard",
+    "question": "Vị vua nào của Việt Nam cho đúc 'Cửu Đỉnh' đang được đặt tại Hoàng thành Huế?",
+    "options": ["Gia Long", "Thành Thái", "Minh Mạng", "Đồng Khánh"],
+    "correct_index": 2
+  },
+  {
+    "id": 111,
+    "difficulty": "hard",
+    "question": "Định luật bảo toàn năng lượng trong vật lý còn được gọi là Định luật mấy của Nhiệt động lực học?",
+    "options": ["Định luật 0", "Định luật 2", "Định luật 3", "Định luật 1"],
+    "correct_index": 3
+  },
+  {
+    "id": 112,
+    "difficulty": "hard",
+    "question": "Kênh đào Panama chính thức mở cửa đi vào hoạt động vào năm nào?",
+    "options": ["1914", "1903", "1920", "1898"],
+    "correct_index": 0
+  },
+  {
+    "id": 113,
+    "difficulty": "hard",
+    "question": "Bộ phim hoạt hình nào đầu tiên trong lịch sử giành giải Phim hoạt hình xuất sắc nhất tại Oscar (năm 2002)?",
+    "options": ["Toy Story", "Shrek", "Spirited Away", "Monsters, Inc."],
+    "correct_index": 1
+  },
+  {
+    "id": 114,
+    "difficulty": "hard",
+    "question": "Triết gia nào nổi tiếng với câu nói 'Tôi tư duy, nên tôi tồn tại' (Cogito, ergo sum)?",
+    "options": ["Socrates", "Immanuel Kant", "René Descartes", "John Locke"],
+    "correct_index": 2
+  },
+  {
+    "id": 115,
+    "difficulty": "hard",
+    "question": "Quốc gia nào sở hữu nhiều di sản thế giới UNESCO nhất tính đến hiện tại?",
+    "options": ["Trung Quốc", "Tây Ban Nha", "Pháp", "Ý (Italy)"],
+    "correct_index": 3
+  },
+  {
+    "id": 116,
+    "difficulty": "hard",
+    "question": "Axit nào sau đây là thành phần chính có trong dịch vị dạ dày của con người?",
+    "options": ["Axit Clohydric (HCl)", "Axit Sunfuric (H2SO4)", "Axit Nitric (HNO3)", "Axit Axetic (CH3COOH)"],
+    "correct_index": 0
+  },
+  {
+    "id": 117,
+    "difficulty": "hard",
+    "question": "Ai là kiến trúc sư thiết kế công trình Nhà hát Opera Sydney nổi tiếng ở Úc?",
+    "options": ["Le Corbusier", "Jørn Utzon", "Frank Lloyd Wright", "Zaha Hadid"],
+    "correct_index": 1
+  },
+  {
+    "id": 118,
+    "difficulty": "hard",
+    "question": "Tổ chức Liên Hợp Quốc (UN) chính thức được thành lập vào năm nào?",
+    "options": ["1919", "1944", "1945", "1950"],
+    "correct_index": 2
+  },
+  {
+    "id": 119,
+    "difficulty": "hard",
+    "question": "Ngôn ngữ nào có số lượng người nói như tiếng mẹ đẻ (native speakers) đông nhất thế giới?",
+    "options": ["Tiếng Anh", "Tiếng Tây Ban Nha", "Tiếng Hindi", "Tiếng Trung (Quan thoại)"],
+    "correct_index": 3
+  },
+  {
+    "id": 120,
+    "difficulty": "hard",
+    "question": "Trong hóa học hữu cơ, hợp chất Benzen có bao nhiêu liên kết đôi trong công thức cấu tạo Kekulé?",
+    "options": ["3", "2", "6", "4"],
+    "correct_index": 0
+  },
+  {
+    "id": 121,
+    "difficulty": "hard",
+    "question": "Cuộc cách mạng công nghiệp lần thứ nhất bắt đầu vào khoảng giữa thế kỷ 18 tại quốc gia nào?",
+    "options": ["Mỹ", "Anh", "Pháp", "Đức"],
+    "correct_index": 1
+  },
+  {
+    "id": 122,
+    "difficulty": "hard",
+    "question": "Trong thiên văn học, 'Ranh giới Event Horizon' gắn liền với vật thể vũ trụ nào?",
+    "options": ["Sao Chuẩn tinh (Quasar)", "Sao Mới (Supernova)", "Hố đen (Black Hole)", "Sao Trung tính (Neutron Star)"],
+    "correct_index": 2
+  },
+  {
+    "id": 123,
+    "difficulty": "hard",
+    "question": "Nhà thơ nào được mệnh danh là 'Thành thi' (Thánh thơ) trong thơ ca cổ điển Trung Quốc?",
+    "options": ["Lý Bạch", "Bạch Cư Dị", "Vương Duy", "Đỗ Phủ"],
+    "correct_index": 3
+  },
+  {
+    "id": 124,
+    "difficulty": "hard",
+    "question": "Bệnh sốt rét ở người là do tác nhân vi sinh vật nào gây ra?",
+    "options": ["Ký sinh trùng Plasmodium", "Vi khuẩn Salmonella", "Virus Dengue", "Nấm Candida"],
+    "correct_index": 0
+  },
+  {
+    "id": 125,
+    "difficulty": "hard",
+    "question": "Đảo Madagascar nằm ở bờ biển phía nào của lục địa Châu Phi?",
+    "options": ["Tây Bắc", "Đông Nam", "Tây Nam", "Đông Bắc"],
+    "correct_index": 1
+  },
+  {
+    "id": 126,
+    "difficulty": "hard",
+    "question": "Toán học hiện đại ứng dụng hệ đếm nhị phân (Binary System) dựa trên hai chữ số nào?",
+    "options": ["1 và 2", "1 và 10", "0 và 1", "0 và 2"],
+    "correct_index": 2
+  },
+  {
+    "id": 127,
+    "difficulty": "hard",
+    "question": "Quốc gia nào sau đây thuộc khu vực Bắc Âu có thủ đô là Reykjavik?",
+    "options": ["Na Uy", "Phần Lan", "Đan Mạch", "Iceland"],
+    "correct_index": 3
+  },
+  {
+    "id": 128,
+    "difficulty": "hard",
+    "question": "Loại hạt hạ nguyên tử nào mang điện tích âm trong nguyên tử?",
+    "options": ["Electron", "Proton", "Neutron", "Quark"],
+    "correct_index": 0
+  },
+  {
+    "id": 129,
+    "difficulty": "hard",
+    "question": "Văn miếu Quốc Tử Giám - trường đại học đầu tiên của Việt Nam - được xây dựng dưới thời vị vua nào?",
+    "options": ["Lý Thái Tổ", "Lý Thánh Tông", "Lý Nhân Tông", "Lý Thái Tông"],
+    "correct_index": 1
+  },
+  {
+    "id": 130,
+    "difficulty": "hard",
+    "question": "Nhà soạn nhạc vĩ đại Ludwig van Beethoven sinh ra tại quốc gia nào?",
+    "options": ["Áo", "Thụy Sĩ", "Đức", "Pháp"],
+    "correct_index": 2
+  },
+  {
+    "id": 131,
+    "difficulty": "hard",
+    "question": "Hệ thống định vị toàn cầu GPS do bộ quốc phòng của quốc gia nào phát triển ban đầu?",
+    "options": ["Nga", "Trung Quốc", "Anh", "Mỹ"],
+    "correct_index": 3
+  },
+  {
+    "id": 132,
+    "difficulty": "hard",
+    "question": "Chất chỉ thị màu Phenolphthalein chuyển sang màu gì trong dung dịch kiềm (bazo)?",
+    "options": ["Hồng (Tím hồng)", "Xanh lục", "Đỏ thẫm", "Không màu"],
+    "correct_index": 0
+  },
+  {
+    "id": 133,
+    "difficulty": "hard",
+    "question": "Chiến dịch Hồ Chí Minh giải phóng hoàn toàn miền Nam Việt Nam diễn ra vào năm nào?",
+    "options": ["1968", "1975", "1972", "1973"],
+    "correct_index": 1
+  },
+  {
+    "id": 134,
+    "difficulty": "hard",
+    "question": "Đỉnh núi K2 - đỉnh núi cao thứ hai thế giới - nằm trên ranh giới giữa hai quốc gia nào?",
+    "options": ["Ấn Độ và Nepal", "Nepal và Trung Quốc", "Pakistan và Trung Quốc", "Ấn Độ và Pakistan"],
+    "correct_index": 2
+  },
+  {
+    "id": 135,
+    "difficulty": "hard",
+    "question": "Trong cơ học lượng tử, nguyên lý bất định được đề xuất bởi nhà vật lý nào?",
+    "options": ["Erwin Schrödinger", "Niels Bohr", "Max Planck", "Werner Heisenberg"],
+    "correct_index": 3
+  }
+]

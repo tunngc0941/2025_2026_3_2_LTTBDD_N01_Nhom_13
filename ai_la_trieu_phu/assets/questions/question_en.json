@@ -1,0 +1,948 @@
+[
+  {
+    "id": 1,
+    "difficulty": "easy",
+    "question": "What is the capital of Vietnam?",
+    "options": ["Hanoi", "Ho Chi Minh City", "Da Nang", "Hai Phong"],
+    "correct_index": 0
+  },
+  {
+    "id": 2,
+    "difficulty": "easy",
+    "question": "Which animal is known as the 'King of the Jungle'?",
+    "options": ["Lion", "Tiger", "Leopard", "Bear"],
+    "correct_index": 1
+  },
+  {
+    "id": 3,
+    "difficulty": "easy",
+    "question": "In which direction does the Sun rise?",
+    "options": ["West", "North", "East", "South"],
+    "correct_index": 2
+  },
+  {
+    "id": 4,
+    "difficulty": "easy",
+    "question": "At what temperature does water freeze under standard atmospheric pressure?",
+    "options": ["100 degrees C", "50 degrees C", "10 degrees C", "0 degrees C"],
+    "correct_index": 3
+  },
+  {
+    "id": 5,
+    "difficulty": "easy",
+    "question": "Which is the largest ocean in the world?",
+    "options": ["Pacific Ocean", "Atlantic Ocean", "Indian Ocean", "Arctic Ocean"],
+    "correct_index": 0
+  },
+  {
+    "id": 6,
+    "difficulty": "easy",
+    "question": "What is the first letter of the English alphabet?",
+    "options": ["B", "A", "C", "D"],
+    "correct_index": 1
+  },
+  {
+    "id": 7,
+    "difficulty": "easy",
+    "question": "How many days are there in a standard year?",
+    "options": ["360 days", "364 days", "365 days", "366 days"],
+    "correct_index": 2
+  },
+  {
+    "id": 8,
+    "difficulty": "easy",
+    "question": "Which fruit is green on the outside and red on the inside?",
+    "options": ["Coconut", "Apple", "Mango", "Watermelon"],
+    "correct_index": 3
+  },
+  {
+    "id": 9,
+    "difficulty": "easy",
+    "question": "Which color do you get when you mix red and yellow?",
+    "options": ["Orange", "Purple", "Green", "Brown"],
+    "correct_index": 0
+  },
+  {
+    "id": 10,
+    "difficulty": "easy",
+    "question": "Which part of the plant performs photosynthesis primary function?",
+    "options": ["Root", "Leaf", "Stem", "Flower"],
+    "correct_index": 1
+  },
+  {
+    "id": 11,
+    "difficulty": "easy",
+    "question": "How many sides does a triangle have?",
+    "options": ["2", "4", "3", "5"],
+    "correct_index": 2
+  },
+  {
+    "id": 12,
+    "difficulty": "easy",
+    "question": "Which gas do humans inhale to survive?",
+    "options": ["Carbon dioxide", "Nitrogen", "Methane", "Oxygen"],
+    "correct_index": 3
+  },
+  {
+    "id": 13,
+    "difficulty": "easy",
+    "question": "How many stars are on the national flag of Vietnam?",
+    "options": ["1", "2", "3", "5"],
+    "correct_index": 0
+  },
+  {
+    "id": 14,
+    "difficulty": "easy",
+    "question": "Which of the following animals can fly?",
+    "options": ["Turtle", "Pigeon", "Cat", "Dog"],
+    "correct_index": 1
+  },
+  {
+    "id": 15,
+    "difficulty": "easy",
+    "question": "How many minutes are in one hour?",
+    "options": ["30 minutes", "100 minutes", "60 minutes", "45 minutes"],
+    "correct_index": 2
+  },
+  {
+    "id": 16,
+    "difficulty": "easy",
+    "question": "What color is cow milk?",
+    "options": ["Green", "Yellow", "Red", "White"],
+    "correct_index": 3
+  },
+  {
+    "id": 17,
+    "difficulty": "easy",
+    "question": "What does the Earth revolve around?",
+    "options": ["The Sun", "The Moon", "Mars", "Venus"],
+    "correct_index": 0
+  },
+  {
+    "id": 18,
+    "difficulty": "easy",
+    "question": "Which of these is a stringed instrument?",
+    "options": ["Drum", "Guitar", "Trumpet", "Flute"],
+    "correct_index": 1
+  },
+  {
+    "id": 19,
+    "difficulty": "easy",
+    "question": "Which city is famous for the Eiffel Tower?",
+    "options": ["London", "New York", "Paris", "Tokyo"],
+    "correct_index": 2
+  },
+  {
+    "id": 20,
+    "difficulty": "easy",
+    "question": "How many players does a standard football team have on the field?",
+    "options": ["9 players", "10 players", "12 players", "11 players"],
+    "correct_index": 3
+  },
+  {
+    "id": 21,
+    "difficulty": "easy",
+    "question": "What do bees collect from flowers to make honey?",
+    "options": ["Nectar", "Leaves", "Roots", "Stems"],
+    "correct_index": 0
+  },
+  {
+    "id": 22,
+    "difficulty": "easy",
+    "question": "What does seawater taste like?",
+    "options": ["Sweet", "Salty", "Sour", "Bitter"],
+    "correct_index": 1
+  },
+  {
+    "id": 23,
+    "difficulty": "easy",
+    "question": "What tool is traditional used to write on a blackboard in a classroom?",
+    "options": ["Pencil", "Pen", "Chalk", "Crayon"],
+    "correct_index": 2
+  },
+  {
+    "id": 24,
+    "difficulty": "easy",
+    "question": "Which country does the Mekong River pass through last before entering the sea?",
+    "options": ["Laos", "Cambodia", "Thailand", "Vietnam"],
+    "correct_index": 3
+  },
+  {
+    "id": 25,
+    "difficulty": "easy",
+    "question": "What is the first color of a traditional rainbow order?",
+    "options": ["Red", "Orange", "Yellow", "Green"],
+    "correct_index": 0
+  },
+  {
+    "id": 26,
+    "difficulty": "easy",
+    "question": "What is the main physiological purpose of sleep for the human body?",
+    "options": ["Continuous physical gain", "Rest and recovery", "Eating", "Heavy exercise"],
+    "correct_index": 1
+  },
+  {
+    "id": 27,
+    "difficulty": "easy",
+    "question": "To which plant family does bamboo belong?",
+    "options": ["Woody plants", "Lotus family", "Grass family (Poaceae)", "Aster family"],
+    "correct_index": 2
+  },
+  {
+    "id": 28,
+    "difficulty": "easy",
+    "question": "Which of these animals lives under water?",
+    "options": ["Chicken", "Rabbit", "Tiger", "Fish"],
+    "correct_index": 3
+  },
+  {
+    "id": 29,
+    "difficulty": "easy",
+    "question": "Which symbol represents the chemical element Hydrogen?",
+    "options": ["H", "O", "N", "C"],
+    "correct_index": 0
+  },
+  {
+    "id": 30,
+    "difficulty": "easy",
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "options": ["Charles Dickens", "William Shakespeare", "Mark Twain", "Ernest Hemingway"],
+    "correct_index": 1
+  },
+  {
+    "id": 31,
+    "difficulty": "easy",
+    "question": "Which is the coldest continent on Earth?",
+    "options": ["Asia", "Africa", "Antarctica", "Europe"],
+    "correct_index": 2
+  },
+  {
+    "id": 32,
+    "difficulty": "easy",
+    "question": "What is 5 times 5?",
+    "options": ["20", "30", "15", "25"],
+    "correct_index": 3
+  },
+  {
+    "id": 33,
+    "difficulty": "easy",
+    "question": "Which planet is known as the 'Red Planet'?",
+    "options": ["Mars", "Venus", "Mercury", "Jupiter"],
+    "correct_index": 0
+  },
+  {
+    "id": 34,
+    "difficulty": "easy",
+    "question": "What color indicates 'stop' on a traffic light?",
+    "options": ["Green", "Red", "Yellow", "Orange"],
+    "correct_index": 1
+  },
+  {
+    "id": 35,
+    "difficulty": "easy",
+    "question": "What global network links computers together worldwide?",
+    "options": ["Landline network", "Television", "The Internet", "Radio network"],
+    "correct_index": 2
+  },
+  {
+    "id": 36,
+    "difficulty": "easy",
+    "question": "In temperate regions, in which season does it usually snow?",
+    "options": ["Spring", "Summer", "Autumn", "Winter"],
+    "correct_index": 3
+  },
+  {
+    "id": 37,
+    "difficulty": "easy",
+    "question": "Which mammal is famous for laying eggs?",
+    "options": ["Platypus", "Whale", "Kangaroo", "Bat"],
+    "correct_index": 0
+  },
+  {
+    "id": 38,
+    "difficulty": "easy",
+    "question": "What device is used to measure body temperature?",
+    "options": ["Weight scale", "Thermometer", "Tape measure", "Clock"],
+    "correct_index": 1
+  },
+  {
+    "id": 39,
+    "difficulty": "easy",
+    "question": "Which traditional eating utensil is widely used in East Asia?",
+    "options": ["Fork", "Spoon", "Chopsticks", "Knife"],
+    "correct_index": 2
+  },
+  {
+    "id": 40,
+    "difficulty": "easy",
+    "question": "Which insect is famous for hard work and teamwork?",
+    "options": ["Fly", "Mosquito", "Spider", "Ant"],
+    "correct_index": 3
+  },
+  {
+    "id": 41,
+    "difficulty": "easy",
+    "question": "What material are modern banknotes in Vietnam mainly made of?",
+    "options": ["Polymer", "Cotton paper", "Fabric", "Metal"],
+    "correct_index": 0
+  },
+  {
+    "id": 42,
+    "difficulty": "easy",
+    "question": "How many days are in a week?",
+    "options": ["5 days", "7 days", "6 days", "8 days"],
+    "correct_index": 1
+  },
+  {
+    "id": 43,
+    "difficulty": "easy",
+    "question": "Pho is a famous traditional dish from which country?",
+    "options": ["Japan", "South Korea", "Vietnam", "China"],
+    "correct_index": 2
+  },
+  {
+    "id": 44,
+    "difficulty": "easy",
+    "question": "Which organ in the body pumps blood to all other parts?",
+    "options": ["Lungs", "Liver", "Stomach", "Heart"],
+    "correct_index": 3
+  },
+  {
+    "id": 45,
+    "difficulty": "easy",
+    "question": "Which continent has the largest land area in the world?",
+    "options": ["Asia", "Africa", "North America", "Europe"],
+    "correct_index": 0
+  },
+  {
+    "id": 46,
+    "difficulty": "easy",
+    "question": "Which land animal is the fastest runner?",
+    "options": ["Lion", "Cheetah", "Horse", "Antelope"],
+    "correct_index": 1
+  },
+  {
+    "id": 47,
+    "difficulty": "easy",
+    "question": "What is ceramics commonly used to make?",
+    "options": ["Clothing", "Bicycles", "Dishes and vases", "Shoes"],
+    "correct_index": 2
+  },
+  {
+    "id": 48,
+    "difficulty": "easy",
+    "question": "What is the largest living creature in the ocean today?",
+    "options": ["Great white shark", "Dolphin", "Tuna", "Blue whale"],
+    "correct_index": 3
+  },
+  {
+    "id": 49,
+    "difficulty": "easy",
+    "question": "Which item is commonly used to protect against rain?",
+    "options": ["Umbrella", "Sunglasses", "Scarf", "Helmet"],
+    "correct_index": 0
+  },
+  {
+    "id": 50,
+    "difficulty": "easy",
+    "question": "How many natural satellites does Earth have?",
+    "options": ["2", "1", "3", "0"],
+    "correct_index": 1
+  },
+  {
+    "id": 51,
+    "difficulty": "medium",
+    "question": "Which city is the capital of Australia?",
+    "options": ["Canberra", "Sydney", "Melbourne", "Brisbane"],
+    "correct_index": 0
+  },
+  {
+    "id": 52,
+    "difficulty": "medium",
+    "question": "Which gas makes up the largest percentage of Earth's atmosphere by volume?",
+    "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Argon"],
+    "correct_index": 1
+  },
+  {
+    "id": 53,
+    "difficulty": "medium",
+    "question": "Who wrote the famous Vietnamese literary work 'Tat Den'?",
+    "options": ["Nam Cao", "Vu Trong Phung", "Ngo Tat To", "Thach Lam"],
+    "correct_index": 2
+  },
+  {
+    "id": 54,
+    "difficulty": "medium",
+    "question": "Which human organ is primarily responsible for filtering blood?",
+    "options": ["Liver", "Lungs", "Stomach", "Kidneys"],
+    "correct_index": 3
+  },
+  {
+    "id": 55,
+    "difficulty": "medium",
+    "question": "Which country has the largest total land area in the world?",
+    "options": ["Russia", "China", "United States", "Canada"],
+    "correct_index": 0
+  },
+  {
+    "id": 56,
+    "difficulty": "medium",
+    "question": "Who created the periodic table of chemical elements?",
+    "options": ["Albert Einstein", "Dmitri Mendeleev", "Isaac Newton", "Marie Curie"],
+    "correct_index": 1
+  },
+  {
+    "id": 57,
+    "difficulty": "medium",
+    "question": "Which is the largest natural freshwater lake in Vietnam?",
+    "options": ["West Lake", "Dau Tieng Lake", "Ba Be Lake", "Tri An Lake"],
+    "correct_index": 2
+  },
+  {
+    "id": 58,
+    "difficulty": "medium",
+    "question": "Which country hosted the first FIFA World Cup in 1930?",
+    "options": ["Switzerland", "Italy", "Brazil", "Uruguay"],
+    "correct_index": 3
+  },
+  {
+    "id": 59,
+    "difficulty": "medium",
+    "question": "Which two bodies of water are connected by the Suez Canal?",
+    "options": ["Mediterranean Sea and Red Sea", "Atlantic Ocean and Pacific Ocean", "Black Sea and Mediterranean Sea", "North Sea and Baltic Sea"],
+    "correct_index": 0
+  },
+  {
+    "id": 60,
+    "difficulty": "medium",
+    "question": "Fog is caused by the condensation of what substance in the air?",
+    "options": ["Ozone gas", "Water vapor", "Carbon dioxide", "Fine dust"],
+    "correct_index": 1
+  },
+  {
+    "id": 61,
+    "difficulty": "medium",
+    "question": "In which year was the first Southeast Asian Peninsular Games (now SEA Games) held?",
+    "options": ["1951", "1965", "1959", "1977"],
+    "correct_index": 2
+  },
+  {
+    "id": 62,
+    "difficulty": "medium",
+    "question": "What is the only mammal capable of true sustained flight?",
+    "options": ["Flying squirrel", "Flying lizard", "Flying fox", "Bat"],
+    "correct_index": 3
+  },
+  {
+    "id": 63,
+    "difficulty": "medium",
+    "question": "Which city is famous for the Colosseum amphitheater?",
+    "options": ["Rome", "Athens", "Madrid", "Milan"],
+    "correct_index": 0
+  },
+  {
+    "id": 64,
+    "difficulty": "medium",
+    "question": "Which element has atomic number Z = 1 on the Periodic Table?",
+    "options": ["Helium", "Hydrogen", "Carbon", "Oxygen"],
+    "correct_index": 1
+  },
+  {
+    "id": 65,
+    "difficulty": "medium",
+    "question": "Which is the longest above-water mountain range in the world?",
+    "options": ["Himalayas", "Rocky Mountains", "Andes", "Alps"],
+    "correct_index": 2
+  },
+  {
+    "id": 66,
+    "difficulty": "medium",
+    "question": "The Battle of Bach Dang River in 938 AD is associated with which famous general?",
+    "options": ["Ly Thuong Kiet", "Tran Hung Dao", "Le Loi", "Ngo Quyen"],
+    "correct_index": 3
+  },
+  {
+    "id": 67,
+    "difficulty": "medium",
+    "question": "Which film tied the record for winning the most Academy Awards (11 Oscars)?",
+    "options": ["Titanic", "Avatar", "La La Land", "Forrest Gump"],
+    "correct_index": 0
+  },
+  {
+    "id": 68,
+    "difficulty": "medium",
+    "question": "Which technology company developed the Windows operating system?",
+    "options": ["Apple", "Microsoft", "Google", "IBM"],
+    "correct_index": 1
+  },
+  {
+    "id": 69,
+    "difficulty": "medium",
+    "question": "Which is the largest island in the world by land area?",
+    "options": ["Madagascar", "Borneo", "Greenland", "Sumatra"],
+    "correct_index": 2
+  },
+  {
+    "id": 70,
+    "difficulty": "medium",
+    "question": "Human blood appears red primarily due to the presence of which protein?",
+    "options": ["White blood cells", "Platelets", "Plasma", "Hemoglobin"],
+    "correct_index": 3
+  },
+  {
+    "id": 71,
+    "difficulty": "medium",
+    "question": "In basic music theory, which note comes immediately after Sol?",
+    "options": ["La", "Ti", "Fa", "Do"],
+    "correct_index": 0
+  },
+  {
+    "id": 72,
+    "difficulty": "medium",
+    "question": "In which year did the historic Battle of Dien Bien Phu take place?",
+    "options": ["1945", "1954", "1968", "1975"],
+    "correct_index": 1
+  },
+  {
+    "id": 73,
+    "difficulty": "medium",
+    "question": "Which country currently has the second-largest population in the world?",
+    "options": ["United States", "Indonesia", "China", "Pakistan"],
+    "correct_index": 2
+  },
+  {
+    "id": 74,
+    "difficulty": "medium",
+    "question": "Which planet in the Solar System possesses the most extensive and visible ring system?",
+    "options": ["Jupiter", "Uranus", "Neptune", "Saturn"],
+    "correct_index": 3
+  },
+  {
+    "id": 75,
+    "difficulty": "medium",
+    "question": "Which inventor successfully commercialized the practical incandescent light bulb?",
+    "options": ["Thomas Edison", "Nikola Tesla", "Alexander Graham Bell", "Benjamin Franklin"],
+    "correct_index": 0
+  },
+  {
+    "id": 76,
+    "difficulty": "medium",
+    "question": "What is the SI unit of electrical current?",
+    "options": ["Volt", "Ampere", "Ohm", "Watt"],
+    "correct_index": 1
+  },
+  {
+    "id": 77,
+    "difficulty": "medium",
+    "question": "What was the original title of the famous Vietnamese story 'Chi Pheo'?",
+    "options": ["Doi lua xung doi", "Con nguoi bot rac", "Cai lo gach cu", "Lang Vu Dai ngay ay"],
+    "correct_index": 2
+  },
+  {
+    "id": 78,
+    "difficulty": "medium",
+    "question": "Which river is widely recognized as the longest river in the world?",
+    "options": ["Amazon River", "Mekong River", "Yangtze River", "Nile River"],
+    "correct_index": 3
+  },
+  {
+    "id": 79,
+    "difficulty": "medium",
+    "question": "Which tech giant acquired Android Inc. in 2005?",
+    "options": ["Google", "Microsoft", "Samsung", "Nokia"],
+    "correct_index": 0
+  },
+  {
+    "id": 80,
+    "difficulty": "medium",
+    "question": "Which city is widely considered the financial capital of India?",
+    "options": ["New Delhi", "Mumbai", "Bangalore", "Kolkata"],
+    "correct_index": 1
+  },
+  {
+    "id": 81,
+    "difficulty": "medium",
+    "question": "The Ok Om Bok festival of the Khmer people is mostly celebrated in which region of Vietnam?",
+    "options": ["Central Highlands", "Northeast Region", "Mekong Delta", "Northwest Region"],
+    "correct_index": 2
+  },
+  {
+    "id": 82,
+    "difficulty": "medium",
+    "question": "What is the approximate speed of light in a vacuum in km/s?",
+    "options": ["150,000 km/s", "200,000 km/s", "250,000 km/s", "300,000 km/s"],
+    "correct_index": 3
+  },
+  {
+    "id": 83,
+    "difficulty": "medium",
+    "question": "Which of the following countries is NOT a member of ASEAN?",
+    "options": ["Bangladesh", "Timor-Leste", "Brunei", "Laos"],
+    "correct_index": 0
+  },
+  {
+    "id": 84,
+    "difficulty": "medium",
+    "question": "The unit of frequency, Hertz (Hz), was named after a physicist from which country?",
+    "options": ["United Kingdom", "Germany", "France", "United States"],
+    "correct_index": 1
+  },
+  {
+    "id": 85,
+    "difficulty": "medium",
+    "question": "Which flower is national flower symbol of Japan?",
+    "options": ["Peony", "Lotus", "Cherry Blossom (Sakura)", "Chrysanthemum"],
+    "correct_index": 2
+  },
+  {
+    "id": 86,
+    "difficulty": "medium",
+    "question": "In Xiangqi (Chinese Chess), which piece is restricted to move only inside the Palace?",
+    "options": ["Horse", "Elephant", "Chariot", "General (King)"],
+    "correct_index": 3
+  },
+  {
+    "id": 87,
+    "difficulty": "medium",
+    "question": "In which famous museum is the Mona Lisa painting displayed?",
+    "options": ["Louvre Museum", "British Museum", "Metropolitan Museum of Art", "Hermitage Museum"],
+    "correct_index": 0
+  },
+  {
+    "id": 88,
+    "difficulty": "medium",
+    "question": "Which programming language is widely used for Artificial Intelligence (AI) and Data Science?",
+    "options": ["HTML", "Python", "CSS", "SQL"],
+    "correct_index": 1
+  },
+  {
+    "id": 89,
+    "difficulty": "medium",
+    "question": "The Great Wall is located in which country?",
+    "options": ["India", "Japan", "China", "South Korea"],
+    "correct_index": 2
+  },
+  {
+    "id": 90,
+    "difficulty": "medium",
+    "question": "Rainbows are created by the refraction and reflection of light through what?",
+    "options": ["Dry air", "Atmospheric dust", "Dark clouds", "Raindrops"],
+    "correct_index": 3
+  },
+  {
+    "id": 91,
+    "difficulty": "medium",
+    "question": "Which gas is released when opening a bottle of carbonated soft drink?",
+    "options": ["Carbon dioxide (CO2)", "Oxygen (O2)", "Nitrogen (N2)", "Methane (CH4)"],
+    "correct_index": 0
+  },
+  {
+    "id": 92,
+    "difficulty": "medium",
+    "question": "Who was the first human to step on the Moon in 1969?",
+    "options": ["Yuri Gagarin", "Neil Armstrong", "Buzz Aldrin", "Michael Collins"],
+    "correct_index": 1
+  },
+  {
+    "id": 93,
+    "difficulty": "medium",
+    "question": "From which country does the Red River flow before entering Vietnam?",
+    "options": ["Laos", "Cambodia", "China", "Thailand"],
+    "correct_index": 2
+  },
+  {
+    "id": 94,
+    "difficulty": "medium",
+    "question": "Which vitamin is synthesized by human skin when exposed to sunlight?",
+    "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+    "correct_index": 3
+  },
+  {
+    "id": 95,
+    "difficulty": "medium",
+    "question": "In which country is the Leaning Tower of Pisa located?",
+    "options": ["Italy", "France", "Spain", "Greece"],
+    "correct_index": 0
+  },
+  {
+    "id": 96,
+    "difficulty": "hard",
+    "question": "Which Tran Dynasty king founded the Truc Lam Yen Tu Zen Buddhist tradition?",
+    "options": ["Tran Nhan Tong", "Tran Thai Tong", "Tran Thanh Tong", "Tran Anh Tong"],
+    "correct_index": 0
+  },
+  {
+    "id": 97,
+    "difficulty": "hard",
+    "question": "Which of the following countries is landlocked?",
+    "options": ["Thailand", "Mongolia", "Vietnam", "Malaysia"],
+    "correct_index": 1
+  },
+  {
+    "id": 98,
+    "difficulty": "hard",
+    "question": "Which chemical compound is primarily responsible for the spicy heat of chili peppers?",
+    "options": ["Piperine", "Curcumin", "Capsaicin", "Allicin"],
+    "correct_index": 2
+  },
+  {
+    "id": 99,
+    "difficulty": "hard",
+    "question": "In which year were the Geneva Accords signed to cease hostilities in Indochina?",
+    "options": ["1946", "1950", "1973", "1954"],
+    "correct_index": 3
+  },
+  {
+    "id": 100,
+    "difficulty": "hard",
+    "question": "Which modern city was historically known as Constantinople?",
+    "options": ["Istanbul", "Athens", "Cairo", "Alexandria"],
+    "correct_index": 0
+  },
+  {
+    "id": 101,
+    "difficulty": "hard",
+    "question": "In biology, which organelle is considered the 'powerhouse' of eukaryotic cells?",
+    "options": ["Endoplasmic reticulum", "Mitochondria", "Golgi apparatus", "Vacuole"],
+    "correct_index": 1
+  },
+  {
+    "id": 102,
+    "difficulty": "hard",
+    "question": "The famous novel 'One Hundred Years of Solitude' was written by an author from which country?",
+    "options": ["Spain", "Argentina", "Colombia", "Mexico"],
+    "correct_index": 2
+  },
+  {
+    "id": 103,
+    "difficulty": "hard",
+    "question": "In the Linux operating system, which command is used to change file access permissions?",
+    "options": ["chown", "chgrp", "sudo", "chmod"],
+    "correct_index": 3
+  },
+  {
+    "id": 104,
+    "difficulty": "hard",
+    "question": "The Danube River flows through or forms the boundary of how many European countries?",
+    "options": ["10", "8", "12", "6"],
+    "correct_index": 0
+  },
+  {
+    "id": 105,
+    "difficulty": "hard",
+    "question": "Which metallic element has the highest melting point on the periodic table?",
+    "options": ["Titanium (Ti)", "Tungsten (W)", "Platinum (Pt)", "Chromium (Cr)"],
+    "correct_index": 1
+  },
+  {
+    "id": 106,
+    "difficulty": "hard",
+    "question": "Who was the first woman to fly into space?",
+    "options": ["Sally Ride", "Svetlana Savitskaya", "Valentina Tereshkova", "Mae Jemison"],
+    "correct_index": 2
+  },
+  {
+    "id": 107,
+    "difficulty": "hard",
+    "question": "Which battle is widely regarded as the major turning point of World War II in Europe?",
+    "options": ["Battle of Normandy", "Battle of Pearl Harbor", "Battle of Berlin", "Battle of Stalingrad"],
+    "correct_index": 3
+  },
+  {
+    "id": 108,
+    "difficulty": "hard",
+    "question": "Artist Salvador Dalí is famously associated with which art movement?",
+    "options": ["Surrealism", "Cubism", "Impressionism", "Expressionism"],
+    "correct_index": 0
+  },
+  {
+    "id": 109,
+    "difficulty": "hard",
+    "question": "What is the deepest known point in Earth's oceans located inside the Mariana Trench?",
+    "options": ["Puerto Rico Trench", "Challenger Deep", "Sunda Trench", "Java Trench"],
+    "correct_index": 1
+  },
+  {
+    "id": 110,
+    "difficulty": "hard",
+    "question": "Which Vietnamese king ordered the casting of the Nine Dynastic Urns (Cuu Dinh) in Hue?",
+    "options": ["Gia Long", "Thanh Thai", "Minh Mang", "Dong Khanh"],
+    "correct_index": 2
+  },
+  {
+    "id": 111,
+    "difficulty": "hard",
+    "question": "The law of conservation of energy corresponds to which Law of Thermodynamics?",
+    "options": ["Zeroth Law", "Second Law", "Third Law", "First Law"],
+    "correct_index": 3
+  },
+  {
+    "id": 112,
+    "difficulty": "hard",
+    "question": "In which year did the Panama Canal officially open for maritime trade?",
+    "options": ["1914", "1903", "1920", "1898"],
+    "correct_index": 0
+  },
+  {
+    "id": 113,
+    "difficulty": "hard",
+    "question": "Which movie won the inaugural Academy Award for Best Animated Feature in 2002?",
+    "options": ["Toy Story", "Shrek", "Spirited Away", "Monsters, Inc."],
+    "correct_index": 1
+  },
+  {
+    "id": 114,
+    "difficulty": "hard",
+    "question": "Which philosopher coined the famous phrase 'I think, therefore I am' (Cogito, ergo sum)?",
+    "options": ["Socrates", "Immanuel Kant", "René Descartes", "John Locke"],
+    "correct_index": 2
+  },
+  {
+    "id": 115,
+    "difficulty": "hard",
+    "question": "Which country boasts the highest number of UNESCO World Heritage Sites?",
+    "options": ["China", "Spain", "France", "Italy"],
+    "correct_index": 3
+  },
+  {
+    "id": 116,
+    "difficulty": "hard",
+    "question": "Which acid is the main chemical component found in human gastric juice?",
+    "options": ["Hydrochloric acid (HCl)", "Sulfuric acid (H2SO4)", "Nitric acid (HNO3)", "Acetic acid (CH3COOH)"],
+    "correct_index": 0
+  },
+  {
+    "id": 117,
+    "difficulty": "hard",
+    "question": "Who was the architect who designed the iconic Sydney Opera House in Australia?",
+    "options": ["Le Corbusier", "Jørn Utzon", "Frank Lloyd Wright", "Zaha Hadid"],
+    "correct_index": 1
+  },
+  {
+    "id": 118,
+    "difficulty": "hard",
+    "question": "In which year was the United Nations (UN) officially established?",
+    "options": ["1919", "1944", "1945", "1950"],
+    "correct_index": 2
+  },
+  {
+    "id": 119,
+    "difficulty": "hard",
+    "question": "Which language has the highest number of native speakers globally?",
+    "options": ["English", "Spanish", "Hindi", "Mandarin Chinese"],
+    "correct_index": 3
+  },
+  {
+    "id": 120,
+    "difficulty": "hard",
+    "question": "In organic chemistry, how many double bonds are in the Kekulé structural model of Benzene?",
+    "options": ["3", "2", "6", "4"],
+    "correct_index": 0
+  },
+  {
+    "id": 121,
+    "difficulty": "hard",
+    "question": "Where did the First Industrial Revolution originate in the mid-18th century?",
+    "options": ["United States", "Great Britain", "France", "Germany"],
+    "correct_index": 1
+  },
+  {
+    "id": 122,
+    "difficulty": "hard",
+    "question": "In astrophysics, the term 'Event Horizon' is associated with which astronomical phenomenon?",
+    "options": ["Quasar", "Supernova", "Black Hole", "Neutron Star"],
+    "correct_index": 2
+  },
+  {
+    "id": 13,
+    "difficulty": "hard",
+    "question": "Which poet is revered as the 'Poet-Saint' (Poet-Historian) in classical Chinese literature?",
+    "options": ["Li Bai", "Bai Juyi", "Wang Wei", "Du Fu"],
+    "correct_index": 3
+  },
+  {
+    "id": 124,
+    "difficulty": "hard",
+    "question": "Human malaria is caused by infection from which micro-organism?",
+    "options": ["Plasmodium parasite", "Salmonella bacteria", "Dengue virus", "Candida fungus"],
+    "correct_index": 0
+  },
+  {
+    "id": 125,
+    "difficulty": "hard",
+    "question": "Madagascar is located off which coast of the African continent?",
+    "options": ["Northwest", "Southeast", "Southwest", "Northeast"],
+    "correct_index": 1
+  },
+  {
+    "id": 126,
+    "difficulty": "hard",
+    "question": "The Binary System in modern computing operates using which two numerical digits?",
+    "options": ["1 and 2", "1 and 10", "0 and 1", "0 and 2"],
+    "correct_index": 2
+  },
+  {
+    "id": 127,
+    "difficulty": "hard",
+    "question": "Which Nordic nation has Reykjavik as its capital city?",
+    "options": ["Norway", "Finland", "Denmark", "Iceland"],
+    "correct_index": 3
+  },
+  {
+    "id": 128,
+    "difficulty": "hard",
+    "question": "Which subatomic particle carries a negative electric charge in an atom?",
+    "options": ["Electron", "Proton", "Neutron", "Quark"],
+    "correct_index": 0
+  },
+  {
+    "id": 129,
+    "difficulty": "hard",
+    "question": "The Temple of Literature (Van Mieu) in Hanoi was built during the reign of which emperor?",
+    "options": ["Ly Thai To", "Ly Thanh Tong", "Ly Nhan Tong", "Ly Thai Tong"],
+    "correct_index": 1
+  },
+  {
+    "id": 130,
+    "difficulty": "hard",
+    "question": "In which country was the famous composer Ludwig van Beethoven born?",
+    "options": ["Austria", "Switzerland", "Germany", "France"],
+    "correct_index": 2
+  },
+  {
+    "id": 131,
+    "difficulty": "hard",
+    "question": "The Global Positioning System (GPS) was originally created by the Department of Defense of which country?",
+    "options": ["Russia", "China", "United Kingdom", "United States"],
+    "correct_index": 3
+  },
+  {
+    "id": 132,
+    "difficulty": "hard",
+    "question": "What color does Phenolphthalein indicator turn in a basic (alkaline) solution?",
+    "options": ["Pink / Magenta", "Green", "Deep Red", "Colorless"],
+    "correct_index": 0
+  },
+  {
+    "id": 133,
+    "difficulty": "hard",
+    "question": "In which year did the Ho Chi Minh Campaign conclude, marking the liberation of Southern Vietnam?",
+    "options": ["1968", "1975", "1972", "1973"],
+    "correct_index": 1
+  },
+  {
+    "id": 134,
+    "difficulty": "hard",
+    "question": "K2, the world's second-highest mountain, lies on the border between which two countries?",
+    "options": ["India and Nepal", "Nepal and China", "Pakistan and China", "India and Pakistan"],
+    "correct_index": 2
+  },
+  {
+    "id": 135,
+    "difficulty": "hard",
+    "question": "In quantum mechanics, the Uncertainty Principle was formulated by which physicist?",
+    "options": ["Erwin Schrödinger", "Niels Bohr", "Max Planck", "Werner Heisenberg"],
+    "correct_index": 3
+  }
+
+]
