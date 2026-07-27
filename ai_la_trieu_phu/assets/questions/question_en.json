@@ -943,6 +943,111 @@
     "question": "In quantum mechanics, the Uncertainty Principle was formulated by which physicist?",
     "options": ["Erwin Schrödinger", "Niels Bohr", "Max Planck", "Werner Heisenberg"],
     "correct_index": 3
+  },
+  {
+    "id": 136,
+    "difficulty": "nightmare",
+    "question": "Which natural mineral registers a perfect 10 on the Mohs scale of mineral hardness?",
+    "options": ["Natural Diamond", "Boron Carbide", "Corundum", "Moissanite"],
+    "correct_index": 0
+  },
+  {
+    "id": 137,
+    "difficulty": "nightmare",
+    "question": "Who was the first US President to serve two non-consecutive terms in history?",
+    "options": ["Grover Cleveland", "Theodore Roosevelt", "Woodrow Wilson", "Martin Van Buren"],
+    "correct_index": 0
+  },
+  {
+    "id": 138,
+    "difficulty": "nightmare",
+    "question": "What is the atomic number (Z) of the synthetic element Oganesson (Og) on the Periodic Table?",
+    "options": ["112", "118", "116", "120"],
+    "correct_index": 1
+  },
+  {
+    "id": 139,
+    "difficulty": "nightmare",
+    "question": "How many stone stelae recording Doctors' names remain preserved at the Temple of Literature in Hanoi today?",
+    "options": ["80", "85", "82", "90"],
+    "correct_index": 2
+  },
+  {
+    "id": 140,
+    "difficulty": "nightmare",
+    "question": "Ganymede, the largest natural satellite in the Solar System, orbits which planet?",
+    "options": ["Saturn", "Uranus", "Neptune", "Jupiter"],
+    "correct_index": 3
+  },
+  {
+    "id": 141,
+    "difficulty": "nightmare",
+    "question": "The ancient trade route network known as the Silk Road was officially opened during which Chinese dynasty?",
+    "options": ["Han Dynasty", "Tang Dynasty", "Song Dynasty", "Qin Dynasty"],
+    "correct_index": 0
+  },
+  {
+    "id": 142,
+    "difficulty": "nightmare",
+    "question": "Which mathematician played a pivotal role in cracking the German Enigma code machine during World War II?",
+    "options": ["John von Neumann", "Alan Turing", "Claude Shannon", "Kurt Gödel"],
+    "correct_index": 1
+  },
+  {
+    "id": 143,
+    "difficulty": "nightmare",
+    "question": "On which exact date was the Paris Peace Accords signed to end the war in Vietnam?",
+    "options": ["December 20, 1972", "April 30, 1975", "January 27, 1973", "September 2, 1973"],
+    "correct_index": 2
+  },
+  {
+    "id": 144,
+    "difficulty": "nightmare",
+    "question": "The discovery of which subatomic particle at CERN led to the 2013 Nobel Prize in Physics?",
+    "options": ["Top Quark", "Neutrino", "Muon", "Higgs Boson"],
+    "correct_index": 3
+  },
+  {
+    "id": 145,
+    "difficulty": "nightmare",
+    "question": "Which country possesses the longest coastline in the world?",
+    "options": ["Canada", "Indonesia", "Russia", "Australia"],
+    "correct_index": 0
+  },
+  {
+    "id": 146,
+    "difficulty": "nightmare",
+    "question": "In Albert Einstein's 'Miracle Year' (Annus Mirabilis) of 1905, how many groundbreaking papers did he publish?",
+    "options": ["3", "4", "5", "6"],
+    "correct_index": 1
+  },
+  {
+    "id": 147,
+    "difficulty": "nightmare",
+    "question": "In which year did the Battle of Paracel Islands take place in the South China Sea?",
+    "options": ["1968", "1972", "1974", "1979"],
+    "correct_index": 2
+  },
+  {
+    "id": 148,
+    "difficulty": "nightmare",
+    "question": "Which species is biologically capable of reverting its life cycle, earning it the label 'immortal'?",
+    "options": ["Tardigrade", "Homarus lobster", "Glass sponge", "Turritopsis dohrnii jellyfish"],
+    "correct_index": 3
+  },
+  {
+    "id": 149,
+    "difficulty": "nightmare",
+    "question": "Who authored the influential political philosophy treatise 'The Spirit of the Laws'?",
+    "options": ["Montesquieu", "Voltaire", "Rousseau", "John Locke"],
+    "correct_index": 0
+  },
+  {
+    "id": 150,
+    "difficulty": "nightmare",
+    "question": "In which year did the World Trade Organization (WTO) officially commence operations replacing GATT?",
+    "options": ["1990", "1995", "1998", "2001"],
+    "correct_index": 1
   }
 
 ]

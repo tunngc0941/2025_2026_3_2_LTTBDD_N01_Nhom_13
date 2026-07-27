@@ -1573,5 +1573,110 @@
     "question": "Trong cơ học lượng tử, nguyên lý bất định được đề xuất bởi nhà vật lý nào?",
     "options": ["Erwin Schrödinger", "Niels Bohr", "Max Planck", "Werner Heisenberg"],
     "correct_index": 3
+  },
+  {
+    "id": 136,
+    "difficulty": "nightmare",
+    "question": "Chất hóa học nào có độ cứng theo thang Mohs bằng đúng 10, ngoại trừ Kim cương nhân tạo đặc biệt?",
+    "options": ["Kim cương tự nhiên", "Cacbua Bo", "Corundum", "Moissanite"],
+    "correct_index": 0
+  },
+  {
+    "id": 137,
+    "difficulty": "nightmare",
+    "question": "Ai là vị tổng thống Mỹ duy nhất trong lịch sử phục vụ hai nhiệm kỳ không liên tiếp nhau?",
+    "options": ["Grover Cleveland", "Theodore Roosevelt", "Woodrow Wilson", "Martin Van Buren"],
+    "correct_index": 0
+  },
+  {
+    "id": 138,
+    "difficulty": "nightmare",
+    "question": "Nguyên tố hóa học Oganesson (Og) trong Bảng tuần hoàn có số hiệu nguyên tử (Z) bằng bao nhiêu?",
+    "options": ["112", "118", "116", "120"],
+    "correct_index": 1
+  },
+  {
+    "id": 139,
+    "difficulty": "nightmare",
+    "question": "Công trình Bia Tiến sĩ tại Văn Miếu - Quốc Tử Giám Hà Nội hiện còn lưu giữ chính xác bao nhiêu tấm bia đá?",
+    "options": ["80", "85", "82", "90"],
+    "correct_index": 2
+  },
+  {
+    "id": 140,
+    "difficulty": "nightmare",
+    "question": "Vệ tinh tự nhiên Ganymede - vệ tinh lớn nhất trong Hệ Mặt Trời - là mặt trăng quay quanh hành tinh nào?",
+    "options": ["Sao Thổ", "Sao Thiên Vương", "Sao Hải Vương", "Sao Mộc"],
+    "correct_index": 3
+  },
+  {
+    "id": 141,
+    "difficulty": "nightmare",
+    "question": "Con đường tơ lụa (Silk Road) nổi tiếng thời cổ đại được khởi xướng bởi triều đại nào của Trung Quốc?",
+    "options": ["Nhà Hán", "Nhà Đường", "Nhà Tống", "Nhà Tần"],
+    "correct_index": 0
+  },
+  {
+    "id": 142,
+    "difficulty": "nightmare",
+    "question": "Mật mã Enigma nổi tiếng được quân đội Đức sử dụng trong Thế chiến II đã bị nhà toán học nào góp công lớn giải mã?",
+    "options": ["John von Neumann", "Alan Turing", "Claude Shannon", "Kurt Gödel"],
+    "correct_index": 1
+  },
+  {
+    "id": 143,
+    "difficulty": "nightmare",
+    "question": "Hiệp định Paris về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam được ký kết chính thức vào ngày tháng năm nào?",
+    "options": ["20/12/1972", "30/04/1975", "27/01/1973", "02/09/1973"],
+    "correct_index": 2
+  },
+  {
+    "id": 144,
+    "difficulty": "nightmare",
+    "question": "Hạt hạ nguyên tử nào được trao giải Nobel Vật lý năm 2013 sau khi được phát hiện tại cỗ máy gia tốc hạt CERN?",
+    "options": ["Quark Top", "Neutrino", "Muon", "Boson Higgs"],
+    "correct_index": 3
+  },
+  {
+    "id": 145,
+    "difficulty": "nightmare",
+    "question": "Quốc gia nào có đường bờ biển dài nhất thế giới?",
+    "options": ["Canada", "Indonesia", "Nga", "Úc"],
+    "correct_index": 0
+  },
+  {
+    "id": 146,
+    "difficulty": "nightmare",
+    "question": "Năm 1905 được gọi là 'Năm kỳ diệu' (Annus Mirabilis) của Albert Einstein vì ông đã xuất bản bao nhiêu bài báo khoa học mang tính cách mạng?",
+    "options": ["3", "4", "5", "6"],
+    "correct_index": 1
+  },
+  {
+    "id": 147,
+    "difficulty": "nightmare",
+    "question": "Trận Hải chiến Hoàng Sa giữa Hải quân Việt Nam Cộng hòa và quân Trung Quốc xâm lược diễn ra vào năm nào?",
+    "options": ["1968", "1972", "1974", "1979"],
+    "correct_index": 2
+  },
+  {
+    "id": 148,
+    "difficulty": "nightmare",
+    "question": "Loài sinh vật nào được cho là có khả năng đảo ngược quá trình lão hóa và đạt đến trạng thái 'bất tử sinh học'?",
+    "options": ["Gấu nước (Tardigrade)", "Cá tôm hầm", "Bọt biển", "Sứa Turritopsis dohrnii"],
+    "correct_index": 3
+  },
+  {
+    "id": 149,
+    "difficulty": "nightmare",
+    "question": "Tác phẩm triết học 'Bàn về bộ máy nhà nước' (The Spirit of the Laws - Tinh thần pháp luật) là của tác giả nào?",
+    "options": ["Montesquieu", "Voltaire", "Rousseau", "John Locke"],
+    "correct_index": 0
+  },
+  {
+    "id": 150,
+    "difficulty": "nightmare",
+    "question": "Tổ chức Thương mại Thế giới (WTO) chính thức đi vào hoạt động thay thế cho GATT vào năm nào?",
+    "options": ["1990", "1995", "1998", "2001"],
+    "correct_index": 1
   }
 ]
