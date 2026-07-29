@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../data/models/question.dart';
 import '../providers/game_provider.dart';
 import '../providers/language_provider.dart';
 import '../data/services/audio_service.dart';
@@ -84,7 +85,6 @@ class _GameScreenState extends State<GameScreen>
   }
 
   void _goToResult() {
-    final game = context.read<GameProvider>();
     Navigator.pushReplacement(
       context,
       MaterialPageRoute(builder: (_) => const ResultScreen()),
@@ -415,7 +415,7 @@ class _GameScreenState extends State<GameScreen>
     );
   }
 
-  Widget _buildAudienceChart(question) {
+  Widget _buildAudienceChart(Question question) {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 6),
       child: Row(
