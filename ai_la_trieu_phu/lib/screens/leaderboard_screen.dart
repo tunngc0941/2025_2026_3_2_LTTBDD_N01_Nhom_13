@@ -212,7 +212,7 @@ class _LeaderboardTile extends StatelessWidget {
       margin: const EdgeInsets.symmetric(vertical: 4),
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
       decoration: BoxDecoration(
-        color: const Color(0xFF1a3a6e).withOpacity(0.7),
+        color: const Color(0xFF1a3a6e).withValuesaalpha: 0.7a: 0.7),
         borderRadius: BorderRadius.circular(12),
         border: rank == 1
             ? Border.all(color: const Color(0xFFFFD700), width: 1.5)

@@ -4,7 +4,6 @@ import 'package:provider/provider.dart';
 import '../providers/game_provider.dart';
 import '../providers/language_provider.dart';
 import '../data/services/audio_service.dart';
-import '../data/services/leaderboard_service.dart';
 import 'result_screen.dart';
 
 /// Màn hình gameplay chính: hiển thị câu hỏi, đáp án, thang tiền, và trợ giúp.
@@ -18,7 +17,6 @@ class GameScreen extends StatefulWidget {
 class _GameScreenState extends State<GameScreen>
     with SingleTickerProviderStateMixin {
   late AnimationController _flashCtrl;
-  late Animation<Color?> _flashAnim;
   bool _showAudienceChart = false;
   Map<int, int> _audienceData = {};
 
@@ -37,10 +35,6 @@ class _GameScreenState extends State<GameScreen>
       vsync: this,
       duration: const Duration(milliseconds: 600),
     );
-    _flashAnim = ColorTween(
-      begin: Colors.transparent,
-      end: Colors.white24,
-    ).animate(_flashCtrl);
 
     // Phát nhạc nền câu đầu
     WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -100,9 +94,7 @@ class _GameScreenState extends State<GameScreen>
   // ─── Trợ giúp ────────────────────────────────────────────────
 
   void _onFiftyFifty() {
-    final game = context.read<GameProvider>();
-    if (game.usedFiftyFifty) return;
-    game.useFiftyFifty();
+    context.read<GameProvider>().useFiftyFifty();
   }
 
   void _onPhoneAFriend() {
@@ -312,7 +304,7 @@ class _GameScreenState extends State<GameScreen>
     );
   }
 
-  Widget _buildAnswerGrid(GameProvider game, question) {
+  Widget _buildAnswerGrid(GameProvider game, Question question) {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 12),
       child: Column(
@@ -337,7 +329,7 @@ class _GameScreenState extends State<GameScreen>
     );
   }
 
-  Widget _buildOptionTile(GameProvider game, int index, question) {
+  Widget _buildOptionTile(GameProvider game, int index, Question question) {
     final isHidden = game.hiddenOptions.contains(index);
     if (isHidden) return const SizedBox(height: 56);
 

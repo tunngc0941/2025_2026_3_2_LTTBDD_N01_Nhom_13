@@ -4,7 +4,6 @@ import 'package:provider/provider.dart';
 import '../providers/game_provider.dart';
 import '../providers/language_provider.dart';
 import '../data/services/audio_service.dart';
-import '../data/services/leaderboard_service.dart';
 import 'game_screen.dart';
 import 'leaderboard_screen.dart';
 import 'settings_screen.dart';

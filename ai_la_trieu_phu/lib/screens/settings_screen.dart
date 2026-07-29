@@ -75,7 +75,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 trailing: Switch(
                   value: !_isMuted,
                   onChanged: (_) => _toggleMute(),
-                  activeColor: const Color(0xFFFFD700),
+                  activeThumbColor: const Color(0xFFFFD700),
                 ),
               ),
 
