@@ -9,7 +9,8 @@ class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
 
   @override
-  State<SettingsScreen> createState() => _SettingsScreenState();
+  State<SettingsScreen> createState() =>
+      _SettingsScreenState();
 }
 
 class _SettingsScreenState extends State<SettingsScreen> {
@@ -35,7 +36,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xFF0a0a2e), Color(0xFF16213e), Color(0xFF0f3460)],
+            colors: [
+              Color(0xFF0a0a2e),
+              Color(0xFF16213e),
+              Color(0xFF0f3460),
+            ],
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
           ),
@@ -49,7 +54,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 children: [
                   IconButton(
                     onPressed: () => Navigator.pop(context),
-                    icon: const Icon(Icons.arrow_back_ios, color: Colors.white),
+                    icon: const Icon(
+                      Icons.arrow_back_ios,
+                      color: Colors.white,
+                    ),
                   ),
                   Text(
                     isVi ? 'CÀI ĐẶT' : 'SETTINGS',
@@ -67,7 +75,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
               // ─── Âm thanh ─────────────────────────────────────
               _SettingTile(
-                icon: _isMuted ? Icons.volume_off : Icons.volume_up,
+                icon: _isMuted
+                    ? Icons.volume_off
+                    : Icons.volume_up,
                 title: isVi ? 'Âm thanh' : 'Sound',
                 subtitle: _isMuted
                     ? (isVi ? 'Đã tắt tiếng' : 'Muted')
@@ -112,7 +122,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
               Center(
                 child: Text(
                   'Nhóm 13 · Phenikaa University',
-                  style: const TextStyle(color: Colors.white24, fontSize: 12),
+                  style: const TextStyle(
+                    color: Colors.white24,
+                    fontSize: 12,
+                  ),
                 ),
               ),
               const SizedBox(height: 16),
@@ -140,15 +153,25 @@ class _SettingTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+      margin: const EdgeInsets.symmetric(
+        horizontal: 16,
+        vertical: 6,
+      ),
+      padding: const EdgeInsets.symmetric(
+        horizontal: 16,
+        vertical: 12,
+      ),
       decoration: BoxDecoration(
         color: const Color(0xFF1a3a6e),
         borderRadius: BorderRadius.circular(14),
       ),
       child: Row(
         children: [
-          Icon(icon, color: const Color(0xFFFFD700), size: 28),
+          Icon(
+            icon,
+            color: const Color(0xFFFFD700),
+            size: 28,
+          ),
           const SizedBox(width: 14),
           Expanded(
             child: Column(
@@ -164,7 +187,10 @@ class _SettingTile extends StatelessWidget {
                 ),
                 Text(
                   subtitle,
-                  style: const TextStyle(color: Colors.white54, fontSize: 12),
+                  style: const TextStyle(
+                    color: Colors.white54,
+                    fontSize: 12,
+                  ),
                 ),
               ],
             ),
