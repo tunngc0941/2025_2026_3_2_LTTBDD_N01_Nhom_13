@@ -5,6 +5,7 @@ import '../providers/game_provider.dart';
 import '../providers/language_provider.dart';
 import '../data/services/audio_service.dart';
 import 'game_screen.dart';
+import 'group_info_screen.dart';
 import 'leaderboard_screen.dart';
 import 'settings_screen.dart';
 
@@ -28,9 +29,13 @@ class _HomeScreenState extends State<HomeScreen>
       vsync: this,
       duration: const Duration(milliseconds: 1200),
     )..repeat(reverse: true);
-    _pulseAnim = Tween<double>(begin: 1.0, end: 1.06).animate(
-      CurvedAnimation(parent: _pulseCtrl, curve: Curves.easeInOut),
-    );
+    _pulseAnim = Tween<double>(begin: 1.0, end: 1.06)
+        .animate(
+          CurvedAnimation(
+            parent: _pulseCtrl,
+            curve: Curves.easeInOut,
+          ),
+        );
 
     // Phát nhạc chào mừng
     AudioService().playGreeting();
@@ -43,7 +48,9 @@ class _HomeScreenState extends State<HomeScreen>
   }
 
   Future<void> _startGame() async {
-    final langCode = context.read<LanguageProvider>().langCode;
+    final langCode = context
+        .read<LanguageProvider>()
+        .langCode;
     final gameProvider = context.read<GameProvider>();
     await gameProvider.startGame(langCode);
     if (!mounted) return;
@@ -62,7 +69,11 @@ class _HomeScreenState extends State<HomeScreen>
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xFF0a0a2e), Color(0xFF16213e), Color(0xFF0f3460)],
+            colors: [
+              Color(0xFF0a0a2e),
+              Color(0xFF16213e),
+              Color(0xFF0f3460),
+            ],
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
           ),
@@ -77,16 +88,20 @@ class _HomeScreenState extends State<HomeScreen>
                   vertical: 8,
                 ),
                 child: Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  mainAxisAlignment:
+                      MainAxisAlignment.spaceBetween,
                   children: [
                     // Settings
                     _IconBtn(
                       icon: 'assets/images/settings.png',
-                      tooltip: isVi ? 'Cài đặt' : 'Settings',
+                      tooltip: isVi
+                          ? 'Cài đặt'
+                          : 'Settings',
                       onTap: () => Navigator.push(
                         context,
                         MaterialPageRoute(
-                          builder: (_) => const SettingsScreen(),
+                          builder: (_) =>
+                              const SettingsScreen(),
                         ),
                       ),
                     ),
@@ -110,14 +125,19 @@ class _HomeScreenState extends State<HomeScreen>
               // ─── Logo pulsing ──────────────────────────────────
               ScaleTransition(
                 scale: _pulseAnim,
-                child: Image.asset('assets/images/logo.png', width: 220),
+                child: Image.asset(
+                  'assets/images/logo.png',
+                  width: 220,
+                ),
               ),
 
               const SizedBox(height: 24),
 
               // ─── Title ────────────────────────────────────────
               Text(
-                isVi ? 'AI LÀ TRIỆU PHÚ' : 'WHO WANTS TO BE A MILLIONAIRE',
+                isVi
+                    ? 'AI LÀ TRIỆU PHÚ'
+                    : 'WHO WANTS TO BE A MILLIONAIRE',
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                   color: Color(0xFFFFD700),
@@ -144,14 +164,47 @@ class _HomeScreenState extends State<HomeScreen>
 
               const SizedBox(height: 16),
 
-              // ─── Bảng xếp hạng ───────────────────────────────
+              // ─── Cài đặt ─────────────────────────────────────
               _GoldButton(
-                label: isVi ? 'BẢNG XẾP HẠNG' : 'LEADERBOARD',
+                label: isVi ? 'CÀI ĐẶT' : 'SETTINGS',
                 outline: true,
                 onTap: () => Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (_) => const LeaderboardScreen(),
+                    builder: (_) => const SettingsScreen(),
+                  ),
+                ),
+              ),
+
+              const SizedBox(height: 12),
+
+              // ─── Thông tin nhóm ──────────────────────────────
+              _GoldButton(
+                label: isVi
+                    ? 'THÔNG TIN NHÓM'
+                    : 'GROUP INFO',
+                outline: true,
+                onTap: () => Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => const GroupInfoScreen(),
+                  ),
+                ),
+              ),
+
+              const SizedBox(height: 12),
+
+              // ─── Bảng xếp hạng ───────────────────────────────
+              _GoldButton(
+                label: isVi
+                    ? 'BẢNG XẾP HẠNG'
+                    : 'LEADERBOARD',
+                outline: true,
+                onTap: () => Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) =>
+                        const LeaderboardScreen(),
                   ),
                 ),
               ),
@@ -160,8 +213,13 @@ class _HomeScreenState extends State<HomeScreen>
 
               // Footer
               Text(
-                isVi ? 'Nhóm 13 · LTTBDD' : 'Group 13 · LTTBDD',
-                style: const TextStyle(color: Colors.white38, fontSize: 12),
+                isVi
+                    ? 'Nhóm 13 · LTTBDD'
+                    : 'Group 13 · LTTBDD',
+                style: const TextStyle(
+                  color: Colors.white38,
+                  fontSize: 12,
+                ),
               ),
               const SizedBox(height: 12),
             ],
@@ -215,7 +273,10 @@ class _GoldButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 6),
+      padding: const EdgeInsets.symmetric(
+        horizontal: 40,
+        vertical: 6,
+      ),
       child: GestureDetector(
         onTap: onTap,
         child: AnimatedContainer(
@@ -226,10 +287,16 @@ class _GoldButton extends StatelessWidget {
             gradient: outline
                 ? null
                 : const LinearGradient(
-                    colors: [Color(0xFFFFD700), Color(0xFFFF8C00)],
+                    colors: [
+                      Color(0xFFFFD700),
+                      Color(0xFFFF8C00),
+                    ],
                   ),
             border: outline
-                ? Border.all(color: const Color(0xFFFFD700), width: 2)
+                ? Border.all(
+                    color: const Color(0xFFFFD700),
+                    width: 2,
+                  )
                 : null,
             borderRadius: BorderRadius.circular(32),
             boxShadow: outline
@@ -246,7 +313,9 @@ class _GoldButton extends StatelessWidget {
             label,
             textAlign: TextAlign.center,
             style: TextStyle(
-              color: outline ? const Color(0xFFFFD700) : Colors.black,
+              color: outline
+                  ? const Color(0xFFFFD700)
+                  : Colors.black,
               fontWeight: FontWeight.w800,
               fontSize: 16,
               letterSpacing: 1.5,
