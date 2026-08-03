@@ -10,6 +10,22 @@ class GroupInfoScreen extends StatelessWidget {
   static const String _githubRepo =
       'https://github.com/tunngc0941/2025_2026_3_2_LTTBDD_N01_Nhom_13';
 
+  Future<void> _openGitHubRepo(BuildContext context) async {
+    final uri = Uri.parse(_githubRepo);
+    final launched = await launchUrl(
+      uri,
+      mode: LaunchMode.externalApplication,
+    );
+
+    if (!launched && context.mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Không thể mở repository GitHub.'),
+        ),
+      );
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final lang = context.watch<LanguageProvider>();
@@ -50,17 +66,17 @@ class GroupInfoScreen extends StatelessWidget {
       {
         'id': '24100498',
         'name': 'Đào Bá Tuấn Ngọc',
-        'role': isVi ? 'Leader' : 'Leader',
+        'role': isVi ? 'Leader' : 'Trưởng nhóm',
       },
       {
         'id': '24100438',
         'name': 'Đỗ Công Tiến',
-        'role': isVi ? 'Member' : 'Member',
+        'role': isVi ? 'Member' : 'Thành viên',
       },
       {
         'id': '24100496',
         'name': 'Đào Sơn Tùng',
-        'role': isVi ? 'Member' : 'Member',
+        'role': isVi ? 'Member' : 'Thành viên',
       },
     ];
 
@@ -171,9 +187,8 @@ class GroupInfoScreen extends StatelessWidget {
                                     ),
                                 decoration: BoxDecoration(
                                   color: Colors.white
-                                      .withValues(
-                                        alpha: 0.08,
-                                      ),
+                                      // ignore: deprecated_member_use
+                                      .withOpacity(0.08),
                                   borderRadius:
                                       BorderRadius.circular(
                                         12,
@@ -242,20 +257,8 @@ class GroupInfoScreen extends StatelessWidget {
                             ),
                             const SizedBox(height: 8),
                             InkWell(
-                              onTap: () async {
-                                final uri = Uri.parse(
-                                  _githubRepo,
-                                );
-                                if (await canLaunchUrl(
-                                  uri,
-                                )) {
-                                  await launchUrl(
-                                    uri,
-                                    mode: LaunchMode
-                                        .externalApplication,
-                                  );
-                                }
-                              },
+                              onTap: () =>
+                                  _openGitHubRepo(context),
                               child: Text(
                                 _githubRepo,
                                 style: const TextStyle(
