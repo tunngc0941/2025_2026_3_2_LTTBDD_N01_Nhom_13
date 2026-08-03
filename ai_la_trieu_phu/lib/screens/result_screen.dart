@@ -17,7 +17,8 @@ class ResultScreen extends StatefulWidget {
 
 class _ResultScreenState extends State<ResultScreen>
     with SingleTickerProviderStateMixin {
-  final TextEditingController _nameCtrl = TextEditingController();
+  final TextEditingController _nameCtrl =
+      TextEditingController();
   late AnimationController _scaleCtrl;
   late Animation<double> _scaleAnim;
   bool _saved = false;
@@ -73,7 +74,7 @@ class _ResultScreenState extends State<ResultScreen>
     );
   }
 
-  void _playAgain() {
+  void _goHome() {
     context.read<GameProvider>().reset();
     Navigator.pushAndRemoveUntil(
       context,
@@ -112,7 +113,10 @@ class _ResultScreenState extends State<ResultScreen>
                       ScaleTransition(
                         scale: _scaleAnim,
                         child: Icon(
-                          isWin ? Icons.emoji_events : Icons.sentiment_dissatisfied,
+                          isWin
+                              ? Icons.emoji_events
+                              : Icons
+                                    .sentiment_dissatisfied,
                           size: 100,
                           color: isWin
                               ? const Color(0xFFFFD700)
@@ -125,8 +129,12 @@ class _ResultScreenState extends State<ResultScreen>
                       // ─── Tiêu đề ──────────────────────────────
                       Text(
                         isWin
-                            ? (isVi ? 'CHÚC MỪNG!' : 'CONGRATULATIONS!')
-                            : (isVi ? 'TIẾC QUÁ!' : 'GAME OVER!'),
+                            ? (isVi
+                                  ? 'CHÚC MỪNG!'
+                                  : 'CONGRATULATIONS!')
+                            : (isVi
+                                  ? 'TIẾC QUÁ!'
+                                  : 'GAME OVER!'),
                         style: TextStyle(
                           color: isWin
                               ? const Color(0xFFFFD700)
@@ -151,7 +159,9 @@ class _ResultScreenState extends State<ResultScreen>
                       ),
                       const SizedBox(height: 6),
                       Text(
-                        isWin ? game.currentPrize : game.guaranteedPrize,
+                        isWin
+                            ? game.currentPrize
+                            : game.guaranteedPrize,
                         style: const TextStyle(
                           color: Color(0xFFFFD700),
                           fontSize: 32,
@@ -162,7 +172,9 @@ class _ResultScreenState extends State<ResultScreen>
                       const SizedBox(height: 8),
                       Text(
                         '${isVi ? 'Câu' : 'Question'} ${game.currentIndex + 1}/15',
-                        style: const TextStyle(color: Colors.white54),
+                        style: const TextStyle(
+                          color: Colors.white54,
+                        ),
                       ),
 
                       const SizedBox(height: 28),
@@ -171,16 +183,23 @@ class _ResultScreenState extends State<ResultScreen>
                       if (!_saved) ...[
                         TextField(
                           controller: _nameCtrl,
-                          style: const TextStyle(color: Colors.white),
+                          style: const TextStyle(
+                            color: Colors.white,
+                          ),
                           decoration: InputDecoration(
                             hintText: isVi
                                 ? 'Nhập tên của bạn...'
                                 : 'Enter your name...',
-                            hintStyle: const TextStyle(color: Colors.white38),
+                            hintStyle: const TextStyle(
+                              color: Colors.white38,
+                            ),
                             filled: true,
-                            fillColor: const Color(0xFF1a3a6e),
+                            fillColor: const Color(
+                              0xFF1a3a6e,
+                            ),
                             border: OutlineInputBorder(
-                              borderRadius: BorderRadius.circular(12),
+                              borderRadius:
+                                  BorderRadius.circular(12),
                               borderSide: BorderSide.none,
                             ),
                             prefixIcon: const Icon(
@@ -191,26 +210,34 @@ class _ResultScreenState extends State<ResultScreen>
                         ),
                         const SizedBox(height: 12),
                         _ActionButton(
-                          label: isVi ? 'LƯU ĐIỂM' : 'SAVE SCORE',
+                          label: isVi
+                              ? 'LƯU ĐIỂM'
+                              : 'SAVE SCORE',
                           icon: Icons.save,
                           onTap: _saveScore,
                           color: const Color(0xFF1a3a6e),
-                          borderColor: const Color(0xFFFFD700),
+                          borderColor: const Color(
+                            0xFFFFD700,
+                          ),
                         ),
                       ],
 
                       const SizedBox(height: 16),
 
-                      // ─── Chơi lại ─────────────────────────────
+                      // ─── Về màn hình chính ──────────────────────
                       _ActionButton(
-                        label: isVi ? 'CHƠI LẠI' : 'PLAY AGAIN',
-                        icon: Icons.replay,
-                        onTap: _playAgain,
-                        gradient: const LinearGradient(
-                          colors: [Color(0xFFFFD700), Color(0xFFFF8C00)],
+                        label: isVi
+                            ? 'VỀ MÀN HÌNH CHÍNH'
+                            : 'BACK TO HOME',
+                        icon: Icons.home,
+                        onTap: _goHome,
+                        color: const Color(0xFF1a3a6e),
+                        borderColor: const Color(
+                          0xFFFFD700,
                         ),
-                        textColor: Colors.black,
                       ),
+
+                      const SizedBox(height: 12),
                     ],
                   ),
                 ),
