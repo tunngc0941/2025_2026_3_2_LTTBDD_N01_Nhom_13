@@ -9,10 +9,12 @@ class LeaderboardScreen extends StatefulWidget {
   const LeaderboardScreen({super.key});
 
   @override
-  State<LeaderboardScreen> createState() => _LeaderboardScreenState();
+  State<LeaderboardScreen> createState() =>
+      _LeaderboardScreenState();
 }
 
-class _LeaderboardScreenState extends State<LeaderboardScreen> {
+class _LeaderboardScreenState
+    extends State<LeaderboardScreen> {
   late Future<List<LeaderboardEntry>> _future;
 
   @override
@@ -62,12 +64,18 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final isVi = context.watch<LanguageProvider>().isVietnamese;
+    final isVi = context
+        .watch<LanguageProvider>()
+        .isVietnamese;
     return Scaffold(
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-            colors: [Color(0xFF0a0a2e), Color(0xFF16213e), Color(0xFF0f3460)],
+            colors: [
+              Color(0xFF0a0a2e),
+              Color(0xFF16213e),
+              Color(0xFF0f3460),
+            ],
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
           ),
@@ -84,7 +92,8 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
                 child: Row(
                   children: [
                     IconButton(
-                      onPressed: () => Navigator.pop(context),
+                      onPressed: () =>
+                          Navigator.pop(context),
                       icon: const Icon(
                         Icons.arrow_back_ios,
                         color: Colors.white,
@@ -104,8 +113,13 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
                     ),
                     IconButton(
                       onPressed: _clearConfirm,
-                      icon: const Icon(Icons.delete_outline, color: Colors.white54),
-                      tooltip: isVi ? 'Xóa tất cả' : 'Clear all',
+                      icon: const Icon(
+                        Icons.delete_outline,
+                        color: Colors.white54,
+                      ),
+                      tooltip: isVi
+                          ? 'Xóa tất cả'
+                          : 'Clear all',
                     ),
                   ],
                 ),
@@ -152,7 +166,8 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
                 child: FutureBuilder<List<LeaderboardEntry>>(
                   future: _future,
                   builder: (context, snapshot) {
-                    if (snapshot.connectionState == ConnectionState.waiting) {
+                    if (snapshot.connectionState ==
+                        ConnectionState.waiting) {
                       return const Center(
                         child: CircularProgressIndicator(
                           color: Color(0xFFFFD700),
@@ -174,7 +189,9 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
                       );
                     }
                     return ListView.builder(
-                      padding: const EdgeInsets.symmetric(horizontal: 16),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 16,
+                      ),
                       itemCount: entries.length,
                       itemBuilder: (context, i) {
                         final e = entries[i];
@@ -196,7 +213,10 @@ class _LeaderboardScreenState extends State<LeaderboardScreen> {
 }
 
 class _LeaderboardTile extends StatelessWidget {
-  const _LeaderboardTile({required this.rank, required this.entry});
+  const _LeaderboardTile({
+    required this.rank,
+    required this.entry,
+  });
 
   final int rank;
   final LeaderboardEntry entry;
@@ -210,12 +230,19 @@ class _LeaderboardTile extends StatelessWidget {
 
     return Container(
       margin: const EdgeInsets.symmetric(vertical: 4),
-      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+      padding: const EdgeInsets.symmetric(
+        horizontal: 12,
+        vertical: 10,
+      ),
       decoration: BoxDecoration(
-        color: const Color(0xFF1a3a6e).withValues(alpha: 0.7),
+        // ignore: deprecated_member_use
+        color: const Color(0xFF1a3a6e).withOpacity(0.7),
         borderRadius: BorderRadius.circular(12),
         border: rank == 1
-            ? Border.all(color: const Color(0xFFFFD700), width: 1.5)
+            ? Border.all(
+                color: const Color(0xFFFFD700),
+                width: 1.5,
+              )
             : null,
       ),
       child: Row(

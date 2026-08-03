@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import 'package:flutter/material.dart';
+=======
+>>>>>>> 725ba07567723b2f2a19d00d65f45833bb48b81b
 import 'package:flutter_test/flutter_test.dart';
 import 'package:provider/provider.dart';
 
@@ -19,6 +22,7 @@ void main() {
       expect(find.text('BẢNG XẾP HẠNG'), findsOneWidget);
     },
   );
+<<<<<<< HEAD
 
   testWidgets('result screen shows home button only', (
     tester,
@@ -43,4 +47,6 @@ void main() {
     expect(find.text('VỀ MÀN HÌNH CHÍNH'), findsOneWidget);
     expect(find.text('CHƠI LẠI'), findsNothing);
   });
+=======
+>>>>>>> 725ba07567723b2f2a19d00d65f45833bb48b81b
 }
