@@ -5,6 +5,7 @@ import '../providers/game_provider.dart';
 import '../providers/language_provider.dart';
 import '../data/services/leaderboard_service.dart';
 import '../data/services/audio_service.dart';
+import '../l10n/app_localizations.dart';
 import 'home_screen.dart';
 
 /// Màn hình kết quả sau khi game kết thúc.
@@ -67,8 +68,10 @@ class _ResultScreenState extends State<ResultScreen>
     if (!mounted) return;
     setState(() => _saved = true);
     ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(
-        content: Text('Đã lưu điểm số!'),
+      SnackBar(
+        content: Text(
+          AppLocalizations.of(context)!.savedScore,
+        ),
         backgroundColor: Color(0xFF2e7d32),
       ),
     );
@@ -89,6 +92,7 @@ class _ResultScreenState extends State<ResultScreen>
       builder: (context, game, lang, _) {
         final isVi = lang.isVietnamese;
         final isWin = game.status == GameStatus.finished;
+        final l10n = AppLocalizations.of(context)!;
 
         return Scaffold(
           body: Container(
@@ -149,9 +153,7 @@ class _ResultScreenState extends State<ResultScreen>
 
                       // ─── Số tiền ──────────────────────────────
                       Text(
-                        isVi
-                            ? 'Bạn đã đạt được:'
-                            : 'You have won:',
+                        isVi ? l10n.youWon : l10n.youWon,
                         style: const TextStyle(
                           color: Colors.white70,
                           fontSize: 15,
@@ -171,7 +173,7 @@ class _ResultScreenState extends State<ResultScreen>
 
                       const SizedBox(height: 8),
                       Text(
-                        '${isVi ? 'Câu' : 'Question'} ${game.currentIndex + 1}/15',
+                        '${l10n.questionLabel} ${game.currentIndex + 1}/15',
                         style: const TextStyle(
                           color: Colors.white54,
                         ),
@@ -188,8 +190,8 @@ class _ResultScreenState extends State<ResultScreen>
                           ),
                           decoration: InputDecoration(
                             hintText: isVi
-                                ? 'Nhập tên của bạn...'
-                                : 'Enter your name...',
+                                ? l10n.enterName
+                                : l10n.enterName,
                             hintStyle: const TextStyle(
                               color: Colors.white38,
                             ),
@@ -211,8 +213,8 @@ class _ResultScreenState extends State<ResultScreen>
                         const SizedBox(height: 12),
                         _ActionButton(
                           label: isVi
-                              ? 'LƯU ĐIỂM'
-                              : 'SAVE SCORE',
+                              ? l10n.saveScore
+                              : l10n.saveScore,
                           icon: Icons.save,
                           onTap: _saveScore,
                           color: const Color(0xFF1a3a6e),
@@ -226,9 +228,7 @@ class _ResultScreenState extends State<ResultScreen>
 
                       // ─── Về màn hình chính ──────────────────────
                       _ActionButton(
-                        label: isVi
-                            ? 'VỀ MÀN HÌNH CHÍNH'
-                            : 'BACK TO HOME',
+                        label: isVi ? l10n.home : l10n.home,
                         icon: Icons.home,
                         onTap: _goHome,
                         color: const Color(0xFF1a3a6e),

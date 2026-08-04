@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 
 import '../providers/language_provider.dart';
 import '../data/services/audio_service.dart';
+import '../l10n/app_localizations.dart';
 
 /// Màn hình cài đặt: bật/tắt âm thanh và chọn ngôn ngữ.
 class SettingsScreen extends StatefulWidget {
@@ -31,6 +32,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
   Widget build(BuildContext context) {
     final lang = context.watch<LanguageProvider>();
     final isVi = lang.isVietnamese;
+    final l10n = AppLocalizations.of(context)!;
 
     return Scaffold(
       body: Container(
@@ -60,7 +62,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     ),
                   ),
                   Text(
-                    isVi ? 'CÀI ĐẶT' : 'SETTINGS',
+                    l10n.settingsTitle.toUpperCase(),
                     style: const TextStyle(
                       color: Color(0xFFFFD700),
                       fontSize: 20,
@@ -78,10 +80,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 icon: _isMuted
                     ? Icons.volume_off
                     : Icons.volume_up,
-                title: isVi ? 'Âm thanh' : 'Sound',
+                title: l10n.sound,
                 subtitle: _isMuted
-                    ? (isVi ? 'Đã tắt tiếng' : 'Muted')
-                    : (isVi ? 'Đang bật' : 'On'),
+                    ? l10n.soundMuted
+                    : l10n.soundOn,
                 trailing: Switch(
                   value: !_isMuted,
                   onChanged: (_) => _toggleMute(),
@@ -92,8 +94,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
               // ─── Ngôn ngữ ─────────────────────────────────────
               _SettingTile(
                 icon: Icons.language,
-                title: isVi ? 'Ngôn ngữ' : 'Language',
-                subtitle: isVi ? 'Tiếng Việt' : 'English',
+                title: l10n.language,
+                subtitle: isVi
+                    ? l10n.vietnamese
+                    : l10n.english,
                 trailing: GestureDetector(
                   onTap: lang.toggleLanguage,
                   child: Row(
@@ -121,7 +125,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               // Footer
               Center(
                 child: Text(
-                  'Nhóm 13 · Phenikaa University',
+                  l10n.group13Footer,
                   style: const TextStyle(
                     color: Colors.white24,
                     fontSize: 12,

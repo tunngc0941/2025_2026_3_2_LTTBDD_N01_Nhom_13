@@ -7,6 +7,7 @@ import '../data/models/question.dart';
 import '../providers/game_provider.dart';
 import '../providers/language_provider.dart';
 import '../data/services/audio_service.dart';
+import '../l10n/app_localizations.dart';
 import 'result_screen.dart';
 
 /// Màn hình gameplay chính: hiển thị câu hỏi, đáp án, thang tiền, và trợ giúp.
@@ -227,6 +228,7 @@ class _GameScreenState extends State<GameScreen>
     return Consumer2<GameProvider, LanguageProvider>(
       builder: (context, game, lang, _) {
         final question = game.currentQuestion;
+        final l10n = AppLocalizations.of(context)!;
         if (question == null) {
           return const Scaffold(
             body: Center(
@@ -320,6 +322,7 @@ class _GameScreenState extends State<GameScreen>
   }
 
   Widget _buildHeader(GameProvider game, bool isVi) {
+    final l10n = AppLocalizations.of(context)!;
     return Padding(
       padding: const EdgeInsets.symmetric(
         horizontal: 16,
@@ -331,7 +334,7 @@ class _GameScreenState extends State<GameScreen>
           Row(
             children: [
               Text(
-                '${isVi ? 'Câu' : 'Q'} ${game.currentIndex + 1}/15',
+                '${l10n.questionLabel} ${game.currentIndex + 1}/15',
                 style: const TextStyle(
                   color: Color(0xFFFFD700),
                   fontSize: 18,
@@ -350,7 +353,7 @@ class _GameScreenState extends State<GameScreen>
               size: 18,
             ),
             label: Text(
-              isVi ? 'Bỏ cuộc' : 'Walk away',
+              l10n.walkAway,
               style: const TextStyle(
                 color: Colors.white54,
                 fontSize: 13,
@@ -613,6 +616,7 @@ class _GameScreenState extends State<GameScreen>
   }
 
   Widget _buildLifelines(GameProvider game, bool isVi) {
+    final l10n = AppLocalizations.of(context)!;
     return Container(
       margin: const EdgeInsets.symmetric(horizontal: 12),
       padding: const EdgeInsets.symmetric(
@@ -632,19 +636,19 @@ class _GameScreenState extends State<GameScreen>
         children: [
           _LifelineBtn(
             image: 'assets/images/delete.png',
-            label: '50:50',
+            label: l10n.fiftyFifty,
             used: game.usedFiftyFifty,
             onTap: _onFiftyFifty,
           ),
           _LifelineBtn(
             image: 'assets/images/telephone.png',
-            label: isVi ? 'Gọi bạn' : 'Call',
+            label: l10n.call,
             used: game.usedPhoneAFriend,
             onTap: _onPhoneAFriend,
           ),
           _LifelineBtn(
             image: 'assets/images/audience.png',
-            label: isVi ? 'Khán giả' : 'Audience',
+            label: l10n.audience,
             used: game.usedAudiencePoll,
             onTap: _onAudiencePoll,
           ),
