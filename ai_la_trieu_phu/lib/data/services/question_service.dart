@@ -7,21 +7,20 @@ import '../models/question.dart';
 class QuestionService {
   static const String _viPath =
       'assets/questions/question_vi.json';
+
   static const String _enPath =
       'assets/questions/question_en.json';
 
-  Future<List<Question>> loadQuestions(
-    String langCode,
-  ) async {
-    final assetPath = langCode.toLowerCase() == 'vi'
+  Future<List<Question>> loadQuestions(String langCode) async {
+    final path = langCode.toLowerCase() == 'vi'
         ? _viPath
         : _enPath;
-    final jsonString = await rootBundle.loadString(
-      assetPath,
-    );
-    final decoded = jsonDecode(jsonString) as List<dynamic>;
 
-    return decoded
+    final jsonString = await rootBundle.loadString(path);
+
+    final List<dynamic> data = jsonDecode(jsonString);
+
+    return data
         .map(
           (item) => Question.fromJson(
             item as Map<String, dynamic>,
@@ -30,52 +29,41 @@ class QuestionService {
         .toList();
   }
 
+
   Future<List<Question>> getRandom15Questions(
     String langCode,
   ) async {
-    final allQuestions = await loadQuestions(langCode);
+    final questions = await loadQuestions(langCode);
 
-    final categorizedQuestions = <String, List<Question>>{
+    final pools = {
       'easy': <Question>[],
       'medium': <Question>[],
       'hard': <Question>[],
       'nightmare': <Question>[],
     };
 
-    for (final question in allQuestions) {
-      final difficulty = question.difficulty.toLowerCase();
-      if (categorizedQuestions.containsKey(difficulty)) {
-        categorizedQuestions[difficulty]!.add(question);
+
+    for (final question in questions) {
+      final level = question.difficulty.toLowerCase();
+
+      if (pools.containsKey(level)) {
+        pools[level]!.add(question);
       } else {
-        categorizedQuestions['easy']!.add(question);
+        pools['easy']!.add(question);
       }
     }
 
-    final selectedQuestions = <Question>[];
 
-    final easyPool = List<Question>.from(
-      categorizedQuestions['easy']!,
-    );
-    final mediumPool = List<Question>.from(
-      categorizedQuestions['medium']!,
-    );
-    final hardPool = List<Question>.from(
-      categorizedQuestions['hard']!,
-    );
-    final nightmarePool = List<Question>.from(
-      categorizedQuestions['nightmare']!,
-    );
+    for (final pool in pools.values) {
+      pool.shuffle();
+    }
 
-    easyPool.shuffle();
-    mediumPool.shuffle();
-    hardPool.shuffle();
-    nightmarePool.shuffle();
 
-    selectedQuestions.addAll(easyPool.take(5));
-    selectedQuestions.addAll(mediumPool.take(4));
-    selectedQuestions.addAll(hardPool.take(4));
-    selectedQuestions.addAll(nightmarePool.take(2));
-
-    return selectedQuestions;
+    return [
+      ...pools['easy']!.take(5),
+      ...pools['medium']!.take(4),
+      ...pools['hard']!.take(4),
+      ...pools['nightmare']!.take(2),
+    ];
   }
 }

@@ -2,97 +2,102 @@ import 'package:audioplayers/audioplayers.dart';
 
 /// Quản lý toàn bộ âm thanh trong game Ai là triệu phú.
 ///
-/// Sử dụng 2 player riêng:
-///  - [_bgPlayer]  : nhạc nền (loop).
-///  - [_sfxPlayer] : hiệu ứng âm thanh (đúng/sai/milestone).
+/// Sử dụng:
+/// - _bgPlayer  : Nhạc nền
+/// - _sfxPlayer : Hiệu ứng âm thanh
 class AudioService {
-  static final AudioService _instance = AudioService._internal();
-  factory AudioService() => _instance;
   AudioService._internal();
+
+  static final AudioService _instance = AudioService._internal();
+
+  factory AudioService() => _instance;
 
   final AudioPlayer _bgPlayer = AudioPlayer();
   final AudioPlayer _sfxPlayer = AudioPlayer();
 
   bool _isMuted = false;
+
   bool get isMuted => _isMuted;
 
-  // ─── Nhạc nền ────────────────────────────────────────────────
+  //==================== PRIVATE ====================
 
-  /// Phát nhạc nền theo mức câu hỏi (1-5, 6-10, 11-15).
+  Future<void> _playBackground(
+    String asset, {
+    ReleaseMode releaseMode = ReleaseMode.loop,
+  }) async {
+    if (_isMuted) return;
+
+    await _bgPlayer.stop();
+    await _bgPlayer.setReleaseMode(releaseMode);
+    await _bgPlayer.play(AssetSource(asset));
+  }
+
+  Future<void> _playEffect(String asset) async {
+    if (_isMuted) return;
+
+    await _sfxPlayer.stop();
+    await _sfxPlayer.play(AssetSource(asset));
+  }
+
+  //==================== BACKGROUND ====================
+
   Future<void> playBackground(int questionIndex) async {
-    if (_isMuted) return;
-    String assetPath;
+    String asset;
+
     if (questionIndex < 5) {
-      assetPath = 'audio/bg1_5.ogg';
+      asset = 'audio/bg1_5.ogg';
     } else if (questionIndex < 10) {
-      assetPath = 'audio/bg6_10.ogg';
+      asset = 'audio/bg6_10.ogg';
     } else {
-      assetPath = 'audio/bg11_15.ogg';
+      asset = 'audio/bg11_15.ogg';
     }
-    await _bgPlayer.stop();
-    await _bgPlayer.setReleaseMode(ReleaseMode.loop);
-    await _bgPlayer.play(AssetSource(assetPath));
+
+    await _playBackground(asset);
   }
 
-  /// Phát nhạc lời chào mở đầu game.
   Future<void> playGreeting() async {
-    if (_isMuted) return;
-    await _bgPlayer.stop();
-    await _bgPlayer.setReleaseMode(ReleaseMode.stop);
-    await _bgPlayer.play(AssetSource('audio/greeting.mp3'));
+    await _playBackground(
+      'audio/greeting.mp3',
+      releaseMode: ReleaseMode.stop,
+    );
   }
 
-  /// Phát nhạc chiến thắng (finish).
   Future<void> playFinish() async {
-    if (_isMuted) return;
-    await _bgPlayer.stop();
-    await _bgPlayer.setReleaseMode(ReleaseMode.stop);
-    await _bgPlayer.play(AssetSource('audio/finish.ogg'));
+    await _playBackground(
+      'audio/finish.ogg',
+      releaseMode: ReleaseMode.stop,
+    );
   }
 
-  /// Dừng nhạc nền.
   Future<void> stopBackground() async {
     await _bgPlayer.stop();
   }
 
-  // ─── Hiệu ứng âm thanh ───────────────────────────────────────
+  //==================== SOUND EFFECT ====================
 
-  /// Phát âm thanh chọn đáp án đúng.
   Future<void> playCorrect() async {
-    if (_isMuted) return;
-    await _sfxPlayer.stop();
-    await _sfxPlayer.play(AssetSource('audio/correct.mp3'));
+    await _playEffect('audio/correct.mp3');
   }
 
-  /// Phát âm thanh chọn đáp án sai.
   Future<void> playWrong() async {
-    if (_isMuted) return;
-    await _sfxPlayer.stop();
-    await _sfxPlayer.play(AssetSource('audio/wrong.mp3'));
+    await _playEffect('audio/wrong.mp3');
   }
 
-  /// Phát âm thanh khi đạt mốc an toàn.
   Future<void> playMilestone() async {
-    if (_isMuted) return;
-    await _sfxPlayer.stop();
-    await _sfxPlayer.play(AssetSource('audio/milestone.ogg'));
+    await _playEffect('audio/milestone.ogg');
   }
 
-  // ─── Bật/Tắt âm thanh ────────────────────────────────────────
+  //==================== SETTINGS ====================
 
-  /// Bật/tắt tất cả âm thanh.
   Future<void> toggleMute() async {
     _isMuted = !_isMuted;
-    if (_isMuted) {
-      await _bgPlayer.setVolume(0);
-      await _sfxPlayer.setVolume(0);
-    } else {
-      await _bgPlayer.setVolume(1);
-      await _sfxPlayer.setVolume(1);
-    }
+
+    final volume = _isMuted ? 0.0 : 1.0;
+
+    await _bgPlayer.setVolume(volume);
+    await _sfxPlayer.setVolume(volume);
   }
 
-  /// Giải phóng tài nguyên khi thoát app.
   Future<void> dispose() async {
     await _bgPlayer.dispose();
     await _sfxPlayer.dispose();

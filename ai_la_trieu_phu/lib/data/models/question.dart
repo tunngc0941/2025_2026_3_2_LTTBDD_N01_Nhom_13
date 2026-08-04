@@ -16,39 +16,40 @@ class Question {
   final String? explanation;
 
   factory Question.fromJson(Map<String, dynamic> json) {
-    final rawDifficulty = (json['difficulty'] ?? '')
-        .toString()
-        .toLowerCase();
-    final normalizedDifficulty = switch (rawDifficulty) {
-      'medium' => 'medium',
-      'hard' => 'hard',
-      'nightmare' => 'nightmare',
-      _ => 'easy',
-    };
+    final difficulty = _normalizeDifficulty(json['difficulty']);
 
-    final options =
-        (json['options'] as List<dynamic>? ?? [])
-            .map((item) => item.toString())
-            .toList();
-
-    final correctAnswerIndex =
+    final correctIndex =
         json['correctAnswerIndex'] ??
         json['correct_index'] ??
-        json['correctIndex'] ??
-        0;
+        json['correctIndex'];
 
     return Question(
-      id: json['id'] is int
-          ? json['id'] as int
-          : int.tryParse(json['id'].toString()) ?? 0,
+      id: _toInt(json['id']),
       question: json['question']?.toString() ?? '',
-      options: options,
-      correctAnswerIndex: correctAnswerIndex is int
-          ? correctAnswerIndex
-          : int.tryParse(correctAnswerIndex.toString()) ??
-                0,
-      difficulty: normalizedDifficulty,
+      options: (json['options'] as List<dynamic>? ?? const [])
+          .map((e) => e.toString())
+          .toList(),
+      correctAnswerIndex: _toInt(correctIndex),
+      difficulty: difficulty,
       explanation: json['explanation']?.toString(),
     );
+  }
+
+  static int _toInt(dynamic value) {
+    if (value is int) return value;
+    return int.tryParse(value?.toString() ?? '') ?? 0;
+  }
+
+  static String _normalizeDifficulty(dynamic value) {
+    switch ((value ?? '').toString().toLowerCase()) {
+      case 'medium':
+        return 'medium';
+      case 'hard':
+        return 'hard';
+      case 'nightmare':
+        return 'nightmare';
+      default:
+        return 'easy';
+    }
   }
 }
