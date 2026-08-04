@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 
 import '../providers/language_provider.dart';
 import '../data/services/leaderboard_service.dart';
+import '../l10n/app_localizations.dart';
 
 /// Màn hình bảng xếp hạng top 10 kết quả tốt nhất.
 class LeaderboardScreen extends StatefulWidget {
@@ -24,31 +25,34 @@ class _LeaderboardScreenState
   }
 
   Future<void> _clearConfirm() async {
+    final l10n = AppLocalizations.of(context)!;
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (_) => AlertDialog(
         backgroundColor: const Color(0xFF16213e),
-        title: const Text(
-          'Xóa bảng xếp hạng?',
-          style: TextStyle(color: Colors.white),
+        title: Text(
+          l10n.clearLeaderboardConfirm,
+          style: const TextStyle(color: Colors.white),
         ),
-        content: const Text(
-          'Tất cả điểm số sẽ bị xóa!',
-          style: TextStyle(color: Colors.white70),
+        content: Text(
+          l10n.clearLeaderboardWarning,
+          style: const TextStyle(color: Colors.white70),
         ),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context, false),
-            child: const Text(
-              'Huỷ',
-              style: TextStyle(color: Colors.white54),
+            child: Text(
+              l10n.cancel,
+              style: const TextStyle(color: Colors.white54),
             ),
           ),
           TextButton(
             onPressed: () => Navigator.pop(context, true),
-            child: const Text(
-              'Xóa',
-              style: TextStyle(color: Color(0xFFe53935)),
+            child: Text(
+              l10n.delete,
+              style: const TextStyle(
+                color: Color(0xFFe53935),
+              ),
             ),
           ),
         ],
@@ -67,6 +71,7 @@ class _LeaderboardScreenState
     final isVi = context
         .watch<LanguageProvider>()
         .isVietnamese;
+    final l10n = AppLocalizations.of(context)!;
     return Scaffold(
       body: Container(
         decoration: const BoxDecoration(
@@ -99,11 +104,11 @@ class _LeaderboardScreenState
                         color: Colors.white,
                       ),
                     ),
-                    const Expanded(
+                    Expanded(
                       child: Text(
-                        'BẢNG XẾP HẠNG',
+                        l10n.leaderboard.toUpperCase(),
                         textAlign: TextAlign.center,
-                        style: TextStyle(
+                        style: const TextStyle(
                           color: Color(0xFFFFD700),
                           fontSize: 20,
                           fontWeight: FontWeight.w900,
@@ -118,8 +123,8 @@ class _LeaderboardScreenState
                         color: Colors.white54,
                       ),
                       tooltip: isVi
-                          ? 'Xóa tất cả'
-                          : 'Clear all',
+                          ? l10n.clearAll
+                          : l10n.clearAll,
                     ),
                   ],
                 ),
@@ -134,11 +139,11 @@ class _LeaderboardScreenState
                 child: Row(
                   children: [
                     const SizedBox(width: 40),
-                    const Expanded(
+                    Expanded(
                       flex: 3,
                       child: Text(
-                        'Tên',
-                        style: TextStyle(
+                        l10n.name,
+                        style: const TextStyle(
                           color: Color(0xFFFFD700),
                           fontWeight: FontWeight.bold,
                         ),
@@ -147,7 +152,7 @@ class _LeaderboardScreenState
                     Expanded(
                       flex: 2,
                       child: Text(
-                        isVi ? 'Giải thưởng' : 'Prize',
+                        l10n.prize,
                         textAlign: TextAlign.right,
                         style: const TextStyle(
                           color: Color(0xFFFFD700),
@@ -163,46 +168,49 @@ class _LeaderboardScreenState
 
               // ─── Danh sách ────────────────────────────────────
               Expanded(
-                child: FutureBuilder<List<LeaderboardEntry>>(
-                  future: _future,
-                  builder: (context, snapshot) {
-                    if (snapshot.connectionState ==
-                        ConnectionState.waiting) {
-                      return const Center(
-                        child: CircularProgressIndicator(
-                          color: Color(0xFFFFD700),
-                        ),
-                      );
-                    }
-                    final entries = snapshot.data ?? [];
-                    if (entries.isEmpty) {
-                      return Center(
-                        child: Text(
-                          isVi
-                              ? 'Chưa có điểm nào được lưu.'
-                              : 'No scores saved yet.',
-                          style: const TextStyle(
-                            color: Colors.white54,
-                            fontSize: 15,
-                          ),
-                        ),
-                      );
-                    }
-                    return ListView.builder(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 16,
-                      ),
-                      itemCount: entries.length,
-                      itemBuilder: (context, i) {
-                        final e = entries[i];
-                        return _LeaderboardTile(
-                          rank: i + 1,
-                          entry: e,
+                child:
+                    FutureBuilder<List<LeaderboardEntry>>(
+                      future: _future,
+                      builder: (context, snapshot) {
+                        if (snapshot.connectionState ==
+                            ConnectionState.waiting) {
+                          return const Center(
+                            child:
+                                CircularProgressIndicator(
+                                  color: Color(0xFFFFD700),
+                                ),
+                          );
+                        }
+                        final entries = snapshot.data ?? [];
+                        if (entries.isEmpty) {
+                          return Center(
+                            child: Text(
+                              isVi
+                                  ? l10n.noScores
+                                  : l10n.noScores,
+                              style: const TextStyle(
+                                color: Colors.white54,
+                                fontSize: 15,
+                              ),
+                            ),
+                          );
+                        }
+                        return ListView.builder(
+                          padding:
+                              const EdgeInsets.symmetric(
+                                horizontal: 16,
+                              ),
+                          itemCount: entries.length,
+                          itemBuilder: (context, i) {
+                            final e = entries[i];
+                            return _LeaderboardTile(
+                              rank: i + 1,
+                              entry: e,
+                            );
+                          },
                         );
                       },
-                    );
-                  },
-                ),
+                    ),
               ),
             ],
           ),
@@ -223,6 +231,7 @@ class _LeaderboardTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
     Color rankColor = Colors.white54;
     if (rank == 1) rankColor = const Color(0xFFFFD700);
     if (rank == 2) rankColor = const Color(0xFFB0BEC5);
@@ -271,7 +280,7 @@ class _LeaderboardTile extends StatelessWidget {
                   ),
                 ),
                 Text(
-                  'Câu ${entry.questionReached}/15',
+                  '${l10n.questionReached} ${entry.questionReached}/15',
                   style: const TextStyle(
                     color: Colors.white38,
                     fontSize: 12,

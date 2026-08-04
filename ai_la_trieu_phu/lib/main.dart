@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import 'package:ai_la_trieu_phu/l10n/app_localizations.dart';
+
 import 'providers/game_provider.dart';
 import 'providers/language_provider.dart';
 import 'screens/home_screen.dart';
@@ -16,8 +18,12 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MultiProvider(
       providers: [
-        ChangeNotifierProvider(create: (_) => LanguageProvider()),
-        ChangeNotifierProvider(create: (_) => GameProvider()),
+        ChangeNotifierProvider(
+          create: (_) => LanguageProvider(),
+        ),
+        ChangeNotifierProvider(
+          create: (_) => GameProvider(),
+        ),
       ],
       child: Consumer<LanguageProvider>(
         builder: (context, lang, _) {
@@ -25,6 +31,10 @@ class MyApp extends StatelessWidget {
             title: 'Ai Là Triệu Phú',
             debugShowCheckedModeBanner: false,
             locale: Locale(lang.langCode),
+            localizationsDelegates:
+                AppLocalizations.localizationsDelegates,
+            supportedLocales:
+                AppLocalizations.supportedLocales,
             theme: ThemeData(
               colorScheme: ColorScheme.fromSeed(
                 seedColor: const Color(0xFFFFD700),

@@ -3,6 +3,7 @@ import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../providers/language_provider.dart';
+import '../l10n/app_localizations.dart';
 
 class GroupInfoScreen extends StatelessWidget {
   const GroupInfoScreen({super.key});
@@ -19,8 +20,10 @@ class GroupInfoScreen extends StatelessWidget {
 
     if (!launched && context.mounted) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Không thể mở repository GitHub.'),
+        SnackBar(
+          content: Text(
+            AppLocalizations.of(context)!.unableToOpenRepo,
+          ),
         ),
       );
     }
@@ -30,53 +33,36 @@ class GroupInfoScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final lang = context.watch<LanguageProvider>();
     final isVi = lang.isVietnamese;
+    final l10n = AppLocalizations.of(context)!;
 
-    final title = isVi
-        ? 'Thông tin bài tập lớn'
-        : 'Group project information';
-    final courseLabel = isVi
-        ? 'Tên môn học'
-        : 'Course name';
-    final courseValue = isVi
-        ? 'Lập trình cho thiết bị di động'
-        : 'Mobile Device Programming';
-    final topicLabel = isVi ? 'Đề tài' : 'Topic';
-    final topicValue = isVi
-        ? 'Trò chơi Ai Là Triệu Phú'
-        : 'Who Wants to Be a Millionaire Game';
-    final instructorLabel = isVi
-        ? 'Giảng viên hướng dẫn'
-        : 'Instructor';
-    final instructorValue = isVi
-        ? 'ThS Nguyễn Xuân Quế'
-        : 'MSc Nguyen Xuan Que';
-    final classCodeLabel = isVi
-        ? 'Mã lớp học'
-        : 'Class code';
-    final classCodeValue = 'LTTBDD_N01_Nhom_13';
-    final membersLabel = isVi
-        ? 'Danh sách thành viên'
-        : 'Members';
-    final githubLabel = isVi
-        ? 'GitHub repository'
-        : 'GitHub repository';
-    final backLabel = isVi ? 'Quay lại' : 'Back';
+    final title = l10n.groupProjectInfo;
+    final courseLabel = l10n.courseName;
+    final courseValue = l10n.courseValue;
+    final topicLabel = l10n.topic;
+    final topicValue = l10n.topicValue;
+    final instructorLabel = l10n.instructor;
+    final instructorValue = l10n.instructorValue;
+    final classCodeLabel = l10n.classCode;
+    final classCodeValue = 'CSE702027-2-3-25(N01)';
+    final membersLabel = l10n.members;
+    final githubLabel = l10n.githubRepo;
+    final backLabel = l10n.back;
 
     final members = <Map<String, String>>[
       {
         'id': '24100498',
         'name': 'Đào Bá Tuấn Ngọc',
-        'role': isVi ? 'Leader' : 'Trưởng nhóm',
+        'role': isVi ? 'Trưởng nhóm' : 'Leader',
       },
       {
         'id': '24100438',
         'name': 'Đỗ Công Tiến',
-        'role': isVi ? 'Member' : 'Thành viên',
+        'role': isVi ? 'Thành viên' : 'Member',
       },
       {
         'id': '24100496',
         'name': 'Đào Sơn Tùng',
-        'role': isVi ? 'Member' : 'Thành viên',
+        'role': isVi ? 'Thành viên' : 'Member',
       },
     ];
 

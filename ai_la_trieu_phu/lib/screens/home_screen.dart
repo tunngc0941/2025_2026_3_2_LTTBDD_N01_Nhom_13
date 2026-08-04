@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 import '../providers/game_provider.dart';
 import '../providers/language_provider.dart';
 import '../data/services/audio_service.dart';
+import '../l10n/app_localizations.dart';
 import 'game_screen.dart';
 import 'group_info_screen.dart';
 import 'leaderboard_screen.dart';
@@ -64,6 +65,7 @@ class _HomeScreenState extends State<HomeScreen>
   Widget build(BuildContext context) {
     final lang = context.watch<LanguageProvider>();
     final isVi = lang.isVietnamese;
+    final l10n = AppLocalizations.of(context)!;
 
     return Scaffold(
       body: Container(
@@ -94,9 +96,7 @@ class _HomeScreenState extends State<HomeScreen>
                     // Settings
                     _IconBtn(
                       icon: 'assets/images/settings.png',
-                      tooltip: isVi
-                          ? 'Cài đặt'
-                          : 'Settings',
+                      tooltip: l10n.settings,
                       onTap: () => Navigator.push(
                         context,
                         MaterialPageRoute(
@@ -135,9 +135,7 @@ class _HomeScreenState extends State<HomeScreen>
 
               // ─── Title ────────────────────────────────────────
               Text(
-                isVi
-                    ? 'AI LÀ TRIỆU PHÚ'
-                    : 'WHO WANTS TO BE A MILLIONAIRE',
+                l10n.appTitle.toUpperCase(),
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                   color: Color(0xFFFFD700),
@@ -158,7 +156,7 @@ class _HomeScreenState extends State<HomeScreen>
 
               // ─── Nút chơi ────────────────────────────────────
               _GoldButton(
-                label: isVi ? 'BẮT ĐẦU CHƠI' : 'PLAY NOW',
+                label: l10n.playNow,
                 onTap: _startGame,
               ),
 
@@ -166,7 +164,7 @@ class _HomeScreenState extends State<HomeScreen>
 
               // ─── Cài đặt ─────────────────────────────────────
               _GoldButton(
-                label: isVi ? 'CÀI ĐẶT' : 'SETTINGS',
+                label: l10n.settings,
                 outline: true,
                 onTap: () => Navigator.push(
                   context,
@@ -180,9 +178,7 @@ class _HomeScreenState extends State<HomeScreen>
 
               // ─── Thông tin nhóm ──────────────────────────────
               _GoldButton(
-                label: isVi
-                    ? 'THÔNG TIN NHÓM'
-                    : 'GROUP INFO',
+                label: l10n.groupInfo,
                 outline: true,
                 onTap: () => Navigator.push(
                   context,
@@ -196,9 +192,7 @@ class _HomeScreenState extends State<HomeScreen>
 
               // ─── Bảng xếp hạng ───────────────────────────────
               _GoldButton(
-                label: isVi
-                    ? 'BẢNG XẾP HẠNG'
-                    : 'LEADERBOARD',
+                label: l10n.leaderboard,
                 outline: true,
                 onTap: () => Navigator.push(
                   context,
@@ -213,9 +207,7 @@ class _HomeScreenState extends State<HomeScreen>
 
               // Footer
               Text(
-                isVi
-                    ? 'Nhóm 13 · LTTBDD'
-                    : 'Group 13 · LTTBDD',
+                l10n.group13Footer,
                 style: const TextStyle(
                   color: Colors.white38,
                   fontSize: 12,
